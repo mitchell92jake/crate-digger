@@ -9,7 +9,7 @@
     <meta name="apple-mobile-web-app-title" content="Crate Digger" />
     <title>Crate Digger</title>
     
-    <style>*{box-sizing:border-box;margin:0;padding:0}:root,[data-theme=ember]{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;--bg-primary:#0c0c0f;--bg-secondary:#15151b;--bg-tertiary:#1e1e26;--border:#30303c;--text-primary:#f2f2f5;--text-secondary:#b4b4c0;--text-muted:#9292a0;--accent:#ff7a40;--on-accent:#1c0a02;--green:#5fc979;--yellow:#ffc845;--red:#ff7468;--blue:#8fb0ff;--font:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif}html,body,#root{height:100%}html,body{overscroll-behavior:none}#root{height:100dvh}body{background:var(--bg-primary);color:var(--text-primary);font:calc(15px * var(--text))/1.4 var(--font);-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;background:0 0;border:none}input,textarea,select{font:inherit}em,i{font-style:normal}:focus-visible{outline:2px solid var(--blue);outline-offset:2px}::-webkit-scrollbar{width:6px}::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}:root{--text:1;--art:1;--line:transparent}:root,[data-theme=ember]{--plan-bg:#1b2238;--art-bg:#2b2b36;--ring:#4a4a59;--press:#3a2114;--toast-link:#a33a08;--tint:#ff74681f}[data-text=small]{--text:.88;--art:.72}[data-text=large]{--text:1.18;--art:1.1}[data-theme=midnight]{--bg-primary:#070b16;--bg-secondary:#0e1526;--bg-tertiary:#18223a;--border:#2b3957;--text-primary:#eef3ff;--text-secondary:#afbcd8;--text-muted:#8f9dbd;--accent:#4fc3f7;--on-accent:#03202e;--blue:#a5b8ff;--plan-bg:#2a2150;--art-bg:#243152;--ring:#45557f;--press:#123a52;--toast-link:#0b5c85}[data-theme=daylight]{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light;--bg-primary:#fff;--bg-secondary:#f4f4f1;--bg-tertiary:#eaeae5;--border:#c6c6be;--text-primary:#17171a;--text-secondary:#46464d;--text-muted:#5c5c64;--accent:#a83c06;--on-accent:#fff;--green:#17652b;--yellow:#7a4d00;--red:#b02318;--blue:#1f56c4;--plan-bg:#dfe6fa;--art-bg:#d6d6cf;--ring:#a5a59c;--press:#f6d9c8;--toast-link:#ffb08a;--tint:#b0231814}[data-theme=violet]{--bg-primary:#0d0917;--bg-secondary:#161026;--bg-tertiary:#221a39;--border:#3f3363;--text-primary:#f5f1ff;--text-secondary:#c5bae0;--text-muted:#a79aca;--accent:#b896ff;--on-accent:#1b0a3d;--blue:#8fd0ff;--plan-bg:#12304a;--art-bg:#30264e;--ring:#5d4d8e;--press:#38246a;--toast-link:#5b2bc4}[data-theme=rose]{--bg-primary:#130a0f;--bg-secondary:#1e1018;--bg-tertiary:#2c1924;--border:#523144;--text-primary:#fff1f6;--text-secondary:#dfbecc;--text-muted:#c09dad;--accent:#ff8ab7;--on-accent:#3a0820;--red:#ff8a6b;--blue:#a9c1ff;--plan-bg:#23204a;--art-bg:#3d2633;--ring:#6e4459;--press:#571d38;--toast-link:#a81455;--tint:#ff8a6b1f}[data-theme=forest]{--bg-primary:#07100c;--bg-secondary:#0e1a14;--bg-tertiary:#172820;--border:#2d4d3e;--text-primary:#eefaf3;--text-secondary:#b4d0c1;--text-muted:#91b0a0;--accent:#45de9b;--on-accent:#03210f;--green:#b4e36b;--yellow:#ffd25e;--red:#ff8f7d;--blue:#9cc8ff;--plan-bg:#14294a;--art-bg:#213a2e;--ring:#3f6a55;--press:#0f4a32;--toast-link:#0a6b40;--tint:#ff8f7d1f}[data-theme=acid]{--bg-primary:#0a0b08;--bg-secondary:#131510;--bg-tertiary:#1e2118;--border:#3a402d;--text-primary:#f6f8ee;--text-secondary:#c1c6b2;--text-muted:#9fa58f;--accent:#cbff3d;--on-accent:#1a2400;--green:#5fe0a0;--yellow:#ffb84d;--red:#ff8272;--blue:#8fbaff;--plan-bg:#2b1f45;--art-bg:#2b2f22;--ring:#525a3f;--press:#3a4a0c;--toast-link:#4a6300;--tint:#ff82721f}[data-theme=mono]{--bg-primary:#0b0b0b;--bg-secondary:#151515;--bg-tertiary:#212121;--border:#3a3a3a;--text-primary:#f4f4f4;--text-secondary:#bdbdbd;--text-muted:#9c9c9c;--accent:#fff;--on-accent:#0b0b0b;--green:#93d8a4;--yellow:#e8c66a;--red:#f2958b;--blue:#fff;--plan-bg:#2e2e2e;--art-bg:#2c2c2c;--ring:#545454;--press:#3a3a3a;--toast-link:#4d4d4d;--tint:#f2958b1f}[data-theme=cream]{color-scheme:light;--bg-primary:#fcf7ea;--bg-secondary:#f4ecd8;--bg-tertiary:#e9dfc6;--border:#c8bb9a;--text-primary:#211b10;--text-secondary:#4a412f;--text-muted:#5d533e;--accent:#0b5a55;--on-accent:#fff;--green:#2f6410;--yellow:#734600;--red:#a02314;--blue:#1f56c4;--plan-bg:#e3dff2;--art-bg:#ddd0b2;--ring:#b3a27c;--press:#cfe3dc;--toast-link:#7fe0d2;--tint:#a0231414}[data-theme=sky]{color-scheme:light;--bg-primary:#f8fbff;--bg-secondary:#eaf1fa;--bg-tertiary:#dbe6f4;--border:#aebfd4;--text-primary:#0e1a2b;--text-secondary:#37475c;--text-muted:#495a71;--accent:#0a4fae;--on-accent:#fff;--green:#17652b;--yellow:#6f4600;--red:#ab2116;--blue:#6a2bb5;--plan-bg:#e4dff7;--art-bg:#c9d8ea;--ring:#93abc6;--press:#c3dbfb;--toast-link:#8cc4ff;--tint:#ab211614}[data-theme=booth]{--bg-primary:#080000;--bg-secondary:#140302;--bg-tertiary:#210705;--border:#4d1712;--text-primary:#ff9d90;--text-secondary:#e27a6c;--text-muted:#cf685a;--accent:#ff5a45;--on-accent:#180000;--green:#ffb59f;--yellow:#ff9a55;--red:#ff6d5c;--blue:#ff9d90;--plan-bg:#330b07;--art-bg:#33100c;--ring:#6b241c;--press:#4a120b;--toast-link:#6b1206}[data-theme=booth] .cover img{filter:grayscale()sepia()hue-rotate(-50deg)saturate(4)brightness(.6)}[data-theme=contrast]{--bg-primary:#000;--bg-secondary:#000;--bg-tertiary:#1a1a1a;--border:#a0a0a0;--text-primary:#fff;--text-secondary:#fff;--text-muted:#e2e2e2;--accent:#ffe100;--on-accent:#000;--green:#6dff8d;--yellow:#ffc845;--red:#ff9a90;--blue:#7fd4ff;--line:var(--border);--plan-bg:#00224d;--art-bg:#333;--ring:#8a8a8a;--press:#4d4400;--toast-link:#7a3000}[data-text=small] .row{min-height:50px}[data-text=small] .row-main{gap:9px;padding:4px 0}[data-text=small] .row .row-text{grid-template-columns:minmax(0,max-content) minmax(0,1fr);align-items:center;column-gap:9px;display:grid}[data-text=small] .row .row-title{text-overflow:ellipsis;white-space:nowrap;grid-column:1/-1;display:block}[data-text=small] .row-title small{display:inline}[data-text=small] .row-title[data-side]:before{content:attr(data-side)}[data-text=small] .row-title+.row-artist .side{display:none}[data-text=small] .row-tags em+em:before{margin:0 3px}[data-text=small] .row-main:not(:last-child) .row-nums{margin-right:2px}[data-text=small] .row .row-artist{max-width:30vw}[data-text=small] .row :is(.row-note,.row-memo){grid-column:1/-1}[data-text=small] .row-nums b{font-size:18px}[data-text=small] .row-nums>span{flex-direction:row-reverse;gap:7px}[data-text=small] .round{width:40px;height:40px}[data-text=small] .line{min-height:50px;padding:5px 0}[data-text=small] .chip{min-height:36px}[data-text=small] .chips:not(.wrap){padding-top:4px;padding-bottom:4px}[data-text=small] .filter-tabs button{min-height:38px}[data-text=small] .topbar{min-height:46px;padding-bottom:2px}[data-text=small] .deck{padding-bottom:7px}[data-text=small] .deck .topbar{min-height:38px}[data-text=small] .deck-line,[data-text=small] .deck .next-up{margin-top:5px}[data-text=small] .bottom-nav button{padding-top:4px}[data-text=small] .nav-icon{height:26px}html{--head:var(--bg-primary)}.edge{display:none}@media not ((orientation:landscape) and (height<=500px)){html[data-home]{--top:calc(14px + env(safe-area-inset-top))}[data-home] .edge{z-index:500;background-color:var(--head);height:calc(12px + env(safe-area-inset-top));display:block;position:fixed;top:0;left:0;right:0}[data-home]:has(.sheet-back) .edge{background-color:color-mix(in srgb, #000 60%, var(--head))}}@media (width<=600px){html:has(.deck){--head:var(--bg-secondary)}html:has(.deck.planning){--head:var(--plan-bg)}html:has(.page){--head:var(--bg-primary)}}:root{--xs:max(11px, calc(12px * var(--text)));--sm:max(11px, calc(13.5px * var(--text)));--md:max(11px, calc(16px * var(--text)));--lg:max(11px, calc(19px * var(--text)));--field:max(16px, calc(16px * var(--text)));--edge:16px;--top:env(safe-area-inset-top)}.app{flex-direction:column;max-width:600px;height:100%;margin:0 auto;display:flex}.view{flex-direction:column;flex:1;min-width:0;min-height:0;display:flex}.scroll{min-height:0;padding:0 var(--edge) 16px;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;flex:1;overflow-y:auto}.foot{padding:10px var(--edge);border-top:1px solid var(--bg-tertiary)}.view:has(>.view)>.topbar{display:none}h1{font-size:var(--lg);font-weight:700}h2{font-size:var(--lg);font-weight:700;line-height:1.25}h3{font-size:var(--sm);color:var(--text-secondary);margin:18px 0 8px;font-weight:600}a{color:var(--accent)}.hint{font-size:var(--sm);color:var(--text-muted);padding:8px 0}.hint .icon{vertical-align:-2px}.muted{color:var(--text-muted)}.good{color:var(--green)}.warn,.hint.warn{color:var(--yellow)}.bad{color:var(--red)}.key{color:var(--accent);font-weight:700}.sr-only{clip-path:inset(50%);white-space:nowrap;width:1px;height:1px;position:absolute;overflow:hidden}.icon{fill:none;stroke:currentColor;stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;flex:none}.topbar{min-height:54px;padding:calc(6px + var(--top)) var(--edge) 4px;align-items:center;gap:8px;display:flex}.topbar h1:not(.sr-only){text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0;overflow:hidden}.topbar h1 small{font-size:var(--sm);color:var(--text-muted);font-weight:500}.topbar .search,.topbar .seg{flex:1;min-width:0;margin:0}.topbar>.icon-btn:last-child{margin-right:-11px}.icon-btn{width:44px;height:44px;color:var(--text-secondary);flex:none;place-items:center;display:grid}.icon-btn.back{color:var(--text-primary);margin-left:-13px}.sub-head{padding:8px var(--edge) 6px;align-items:center;gap:4px;display:flex}.sub-head>div{flex:1;min-width:0}.sub-head h2{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.sub-head p{font-size:var(--sm);color:var(--text-muted)}.btn-primary,.btn-secondary,.btn-danger{border:1px solid var(--line);min-height:46px;font-size:var(--md);border-radius:12px;justify-content:center;align-items:center;gap:7px;padding:4px 18px;font-weight:600;display:inline-flex}.btn-primary{background:var(--accent);color:var(--on-accent);border-color:#0000}.btn-secondary{background:var(--bg-tertiary)}.btn-secondary.on{background:var(--accent);color:var(--on-accent)}.btn-danger{background:var(--tint);color:var(--red)}.btn-sm{min-height:40px;font-size:var(--sm);padding:2px 14px}.wide{width:100%}.wide+.wide,.two+.wide,h2+.wide{margin-top:10px}.gap{margin-top:14px}.two{grid-template-columns:1fr 1fr;gap:10px;display:grid}.two+.two,.wide+.two{margin-top:10px}.two>*{min-width:0;padding-left:10px;padding-right:10px}.two>:only-child{grid-column:1/-1}.btn-row{flex-wrap:wrap;justify-content:center;gap:8px;display:flex}.link{min-height:40px;font-size:var(--sm);color:var(--accent);flex:none;align-items:center;gap:5px;font-weight:600;display:inline-flex}p .link{min-height:0;font-size:inherit;margin:-10px -6px;padding:10px 6px;text-decoration:underline;display:inline}.round{border:1px solid var(--line);background:var(--bg-tertiary);border-radius:50%;flex:none;place-items:center;width:44px;height:44px;display:grid}.round.on{background:var(--accent);color:var(--on-accent)}button:disabled,button[aria-disabled=true]{opacity:.45;cursor:default}.chips{padding:6px var(--edge);scrollbar-width:none;flex:none;gap:8px;display:flex;overflow-x:auto}.chips::-webkit-scrollbar{display:none}.chips.wrap{flex-wrap:wrap;padding:0;overflow:visible}.chip{border:1px solid var(--line);background:var(--bg-tertiary);min-height:40px;font-size:var(--sm);white-space:nowrap;border-radius:20px;flex:none;justify-content:center;align-items:center;gap:6px;padding:2px 14px;font-weight:600;display:inline-flex}.chip small{font-size:var(--xs);color:var(--text-secondary);font-weight:500}.chip.on{background:var(--text-primary);color:var(--bg-primary)}.chip.on small{color:inherit}.seg{border:1px solid var(--line);background:var(--bg-tertiary);border-radius:12px;padding:3px;display:flex}.seg button{min-height:38px;font-size:var(--sm);color:var(--text-secondary);white-space:nowrap;border-radius:9px;flex:auto;padding:2px 6px;font-weight:600}.seg .on{background:var(--text-primary);color:var(--bg-primary)}input,textarea,select{border:1px solid var(--border);background:var(--bg-secondary);min-width:0;color:var(--text-primary);font-size:var(--field);border-radius:12px}input{min-height:46px;padding:0 12px}textarea{resize:vertical;width:100%;padding:10px 12px;display:block}input::placeholder,textarea::placeholder{color:var(--text-muted);opacity:1}.search{margin:0 var(--edge);border:1px solid var(--border);background:var(--bg-secondary);color:var(--text-muted);border-radius:12px;align-items:center;padding-left:12px;display:flex}.search:focus-within{border-color:var(--blue)}.search input{background:0 0;border:none;outline:none;flex:1;min-height:42px;padding:0 8px}.search input::-webkit-search-cancel-button{display:none}.search .icon-btn{height:42px}.form{flex-direction:column;gap:12px;display:flex}.form label{font-size:var(--sm);color:var(--text-secondary);flex-direction:column;gap:5px;display:flex}.scroll>.line:first-child{margin-top:4px}.save-row{gap:8px;margin:12px 0;display:flex}.save-row input{flex:1}.row{border-bottom:1px solid var(--bg-tertiary);align-items:center;gap:8px;min-height:68px;display:flex}.row-main{text-align:left;flex:1;align-items:center;gap:12px;min-width:0;padding:6px 0;display:flex}.row-text{flex:1;min-width:0}.row-title{-webkit-line-clamp:2;font-size:var(--md);-webkit-box-orient:vertical;font-weight:600;line-height:1.25;display:-webkit-box;overflow:hidden}.row-title:has(small){-webkit-line-clamp:3}:is(.row-title,.deck-title) small{max-width:100%;color:var(--text-secondary);font-size:.9em;font-weight:500;display:inline-block}.row-artist{text-overflow:ellipsis;white-space:nowrap;font-size:var(--sm);color:var(--text-secondary);display:block;overflow:hidden}.row-tags{height:1.45em;font-size:var(--xs);color:var(--text-muted);flex-wrap:wrap;line-height:1.45;display:flex;overflow:hidden}.row-tags:empty{display:none}.row-tags em{text-overflow:ellipsis;white-space:nowrap;max-width:100%;overflow:hidden}.row-tags em+em:before{content:"·";color:var(--text-muted);margin:0 5px;font-weight:400}.row-tags .good,.row-tags .bad,.row-tags .warn{font-weight:600}.row-note{font-size:var(--xs);color:var(--yellow);font-weight:600;line-height:1.45}.row-memo{text-overflow:ellipsis;white-space:nowrap;font-size:var(--xs);color:var(--text-secondary);display:block;overflow:hidden}.row-nums{font-size:var(--sm);font-variant-numeric:tabular-nums;color:var(--text-secondary);flex-direction:column;flex:none;align-items:flex-end;display:flex}.row-nums b{font-size:max(11px, calc(22px * var(--text)));color:var(--text-primary);line-height:1.15}.row-nums b,.row-nums .key{position:relative}.row-nums sup{line-height:1;position:absolute;top:.15em;left:calc(100% + 1px)}.row-main:not(:last-child) .row-nums{margin-right:5px}.row-nums b.range{font-size:var(--md);line-height:1.4}.row-nums>span{flex-direction:column;align-items:flex-end;line-height:1.35;display:flex}.is-played .row-main{opacity:.65}.side,[data-text=small] .row-title[data-side]:before{background:var(--bg-tertiary);color:var(--text-primary);border-radius:5px;margin-right:7px;padding:0 5px;font-size:max(11px,.8em);font-weight:600;line-height:1.45;display:inline-block}.side.big{text-align:center;min-width:36px;font-size:var(--sm);color:var(--text-primary);border-radius:7px;flex:none;margin:0;padding:4px 6px}sup{color:var(--yellow);font-size:max(11px,.6em)}.cover{width:calc(var(--size) * var(--art));height:calc(var(--size) * var(--art));background:var(--art-bg);border-radius:7px;flex:none;place-items:center;display:grid;overflow:hidden}.cover img{object-fit:cover;width:100%;height:100%}.cover i{border:calc(var(--size) / 8) solid var(--ring);border-radius:50%;width:55%;height:55%}.num{text-align:center;width:20px;font-size:var(--sm);font-variant-numeric:tabular-nums;color:var(--text-muted);flex:none}.line{border-bottom:1px solid var(--bg-tertiary);text-align:left;align-items:center;gap:12px;width:100%;min-height:62px;padding:8px 0;display:flex}.line .row-text>*{text-overflow:ellipsis;white-space:nowrap;display:block;overflow:hidden}.line b{font-size:var(--md);font-weight:600}.line .row-text>span{font-size:var(--sm);color:var(--text-secondary)}.line>.icon{color:var(--text-muted)}.mini{border-bottom:1px solid var(--bg-tertiary);text-align:left;width:100%;min-height:44px;font-size:var(--sm);color:var(--text-secondary);align-items:center;gap:12px;display:flex}.mini span{text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0;overflow:hidden}.mini b{font-size:var(--md);color:var(--text-primary);font-weight:500}.mini>i{font-variant-numeric:tabular-nums;flex:none}.swab{border-radius:50%;flex:none;width:12px;height:12px;display:inline-block}.sub-head .swab{margin-right:8px}.list-bar,.list-note{min-height:40px;font-size:var(--sm);color:var(--text-muted);align-items:center;gap:2px;display:flex}.list-bar .link,.list-note .link,.sub-head .link{justify-content:center;min-width:44px;padding:0 8px}.list-bar .link:last-child,.list-note .link:last-child,.sub-head .link:last-child{margin-right:-8px}.list-bar{padding:0 var(--edge);border-bottom:1px solid var(--bg-tertiary);flex:none}.list-bar>span,.list-note>span{text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0;overflow:hidden}.list-note b{color:var(--text-primary)}.sort{align-items:center;gap:6px;display:flex}.sort select{field-sizing:content;appearance:none;background:0 0;border:none;min-height:40px;margin-right:-22px;padding-right:22px;font-weight:600}.sort .icon{pointer-events:none}.sort option{background:var(--bg-secondary)}.empty-state{text-align:center;color:var(--text-secondary);flex-direction:column;align-items:center;gap:12px;padding:32px 12px;display:flex}.empty-state p,.foot .hint{text-wrap:balance}.empty-state>.wide{max-width:320px;margin:0}.empty-state>.icon{color:var(--text-muted)}.empty-state h2{color:var(--text-primary)}.welcome{max-width:420px;margin:auto}#root>.welcome{flex-direction:column;justify-content:center;min-height:100dvh;display:flex}.notice{background:var(--bg-tertiary);font-size:var(--sm);border-radius:10px;align-items:center;gap:12px;margin:10px 0;padding:10px 12px;display:flex}.notice span{flex:1}.notice.bad{background:var(--tint)}.view>.notice{margin:8px var(--edge)}.foot .notice{margin-top:0}.foot .notice .link{min-height:0}.deck{background:var(--bg-secondary);flex:none;padding-bottom:14px}.deck.planning{background:var(--plan-bg)}.deck .topbar{min-height:50px;padding-top:calc(3px + var(--top));padding-bottom:3px}.deck .topbar h1:not(.sr-only){font-size:var(--md);color:var(--text-secondary);font-weight:600}.deck .row-artist{-webkit-line-clamp:2;white-space:normal;-webkit-box-orient:vertical;display:-webkit-box}[data-text=large] :is(.deck-title,.deck .row-artist){-webkit-line-clamp:3}.deck-actions{padding:8px var(--edge) 0;flex-wrap:wrap;align-items:center;gap:8px;display:flex}.deck-actions .chip{min-height:36px}.log{white-space:nowrap;margin-right:auto}@media (width<=400px),(orientation:landscape) and (height<=500px){.log>span{display:none}}.deck-main,.deck-line{padding:0 var(--edge);justify-content:space-between;align-items:center;gap:12px;display:flex}.deck-main .row-main{padding:0}.deck-title{-webkit-line-clamp:2;font-size:var(--lg);-webkit-box-orient:vertical;font-weight:700;line-height:1.2;display:-webkit-box;overflow:hidden}.deck-nums{font-variant-numeric:tabular-nums;flex-direction:column;flex:none;align-items:flex-end;display:flex}.deck-nums b{font-size:max(11px, calc(34px * var(--text)));line-height:1}.deck-nums>span{font-size:var(--sm);color:var(--text-secondary);align-items:center;gap:6px;margin-top:3px;display:flex}.deck-nums .key{font-size:var(--lg);line-height:1.2}.deck-nums:disabled{opacity:1}.deck-note{width:100%;min-height:30px;padding:4px var(--edge) 0;text-align:left;font-size:var(--sm);color:var(--text-secondary);align-items:center;gap:6px;display:flex}.deck-note span{text-overflow:ellipsis;white-space:nowrap;min-width:0;overflow:hidden}.deck-line{font-size:var(--sm);color:var(--text-secondary);margin-top:8px}.pitch{border:1px solid var(--line);background:var(--bg-tertiary);border-radius:12px;align-items:center;display:flex}.pitch b{text-align:center;min-width:68px;font-size:var(--md);font-variant-numeric:tabular-nums}.step{-webkit-touch-callout:none;place-items:center;width:52px;height:44px;display:grid}.pitch b,.step{color:var(--text-primary)}.next-up{margin:10px var(--edge) 0;border:1px solid var(--line);background:var(--bg-tertiary);border-radius:14px;align-items:center;gap:10px;padding:5px 5px 5px 12px;display:flex}.next-up .icon-btn{margin:0 -8px}.next-up.start.take-over{padding-left:12px}.start+.take-over{margin-top:0}.take-over p{flex:1;min-width:0;line-height:1.3}.take-over p span{font-size:var(--xs);color:var(--text-secondary);display:block}.take-over b{font-weight:600}.take-over .btn-secondary{border-radius:10px;min-height:44px;padding:0 14px 0 11px}.heard-mark{--size:60px;background:var(--bg-tertiary);color:var(--accent)}.heard-keys{padding:10px var(--edge) 0;flex-wrap:wrap;align-items:center;gap:8px;display:flex}.heard-keys p{font-size:var(--sm);color:var(--text-secondary);flex:999 150px;line-height:1.35}.key-chips{flex:1 0 auto;gap:8px;display:flex}.key-row:has(.key-chips) input{flex:1 0 96px}.key-chips .chip{min-height:48px;font-size:var(--md);border-radius:12px;flex-direction:column;flex:1;gap:0;min-width:62px;padding:2px 9px;line-height:1.2}.next-up .btn-primary{border-radius:10px;min-height:44px;padding:0 16px 0 12px}.next-track{text-align:left;flex:1;min-width:0;min-height:44px}.next-track b,.next-track span:not(.cover){text-overflow:ellipsis;white-space:nowrap;display:block;overflow:hidden}.next-track span:not(.cover){font-size:var(--xs);color:var(--text-secondary)}.next-track b{font-size:var(--md);color:var(--text-primary);font-weight:600}.next-up.start{margin-bottom:10px;padding-left:5px}.start .next-track{align-items:center;gap:10px;display:flex}.start .next-track>span:not(.cover){flex:1;min-width:0}.filter-row{border-bottom:1px solid var(--bg-tertiary);flex:none;align-items:center;display:flex}.filter-row .chips{flex:1;min-width:0;padding-right:24px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),#0000);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),#0000)}.filter-row>.icon-btn{width:52px;color:var(--text-primary)}.dot{position:relative}.dot:after{content:"";background:var(--accent);border-radius:50%;width:9px;height:9px;position:absolute;top:9px;right:11px}.set-log{margin-bottom:14px;list-style:none}.set-log li{border-bottom:1px solid var(--bg-tertiary);align-items:center;display:flex}.set-log .icon-btn{margin-right:-12px}.set-log button:not(.icon-btn){text-align:left;flex:1;align-items:center;gap:12px;min-width:0;min-height:52px;padding:5px 0;display:flex}.set-log time,.log-nums{font-size:var(--sm);font-variant-numeric:tabular-nums;color:var(--text-secondary);flex:none}.set-log b{text-overflow:ellipsis;white-space:nowrap;font-weight:600;display:block;overflow:hidden}.filter-tabs{padding:0 var(--edge);box-shadow:inset 0 -1px var(--bg-tertiary);flex:none;grid-template-columns:repeat(5,auto);display:grid}.filter-tabs button{min-height:44px;font-size:var(--sm);color:var(--text-secondary);white-space:nowrap;border-bottom:2px solid #0000;padding:0 4px;font-weight:600}.filter-tabs .open{border-color:var(--text-primary);color:var(--text-primary)}.filter-tabs .used{color:var(--text-primary)}.filter-tabs i{background:var(--text-primary);color:var(--bg-primary);font-size:var(--xs);border-radius:9px;margin-left:4px;padding:1px 6px}.sheet-back{z-index:300;background:#0009;justify-content:center;align-items:flex-end;display:flex;position:fixed;inset:0}.sheet{width:100%;max-width:600px;max-height:calc(100dvh - 28px - var(--top));border-top:1px solid var(--border);background:var(--bg-primary);border-radius:18px 18px 0 0;outline:none;flex-direction:column;display:flex}.sheet-top{padding:0 var(--edge);touch-action:none;flex:none}.grab{background:var(--border);border-radius:3px;width:38px;height:5px;margin:8px auto 2px;display:block}.sheet-head{align-items:center;gap:8px;min-height:48px;display:flex}.sheet-head>:first-child{flex:1;min-width:0}.sheet-head .icon-btn{align-self:flex-start;margin-right:-11px}.sheet-body{padding:8px var(--edge) calc(20px + env(safe-area-inset-bottom));overscroll-behavior:contain;overflow-y:auto}.sheet-body>h3:first-child{margin-top:0}.sheet-track{align-items:center;gap:12px;display:flex}.sheet-track h2{overflow-wrap:anywhere}.sheet-track .row-tags{height:auto;display:block}.playing-now{color:var(--accent);justify-content:center;align-items:center;gap:7px;font-weight:600;display:flex}.follow{font-size:var(--sm);color:var(--text-secondary);padding-top:10px}.follow.warn{color:var(--yellow)}.follow b{color:var(--text-primary)}.bpm-form{grid-template-columns:1fr 1fr auto;gap:8px;display:grid}.bpm-form input{font-weight:600}.under-form{min-height:40px;font-size:var(--sm);color:var(--text-secondary);justify-content:space-between;align-items:center;gap:10px;display:flex}.under-form .warn{color:var(--yellow)}.energy{grid-template-columns:repeat(5,1fr);gap:8px;display:grid}.energy .chip{min-height:44px;font-size:var(--md);padding:0}.ends{font-size:var(--xs);color:var(--text-muted);justify-content:space-between;padding-top:4px;display:flex}.h-row{justify-content:space-between;align-items:center;margin-top:12px;display:flex}.h-row h3{margin:0}.steps{margin:4px 0 16px 20px;line-height:1.7}.links{flex-wrap:wrap;align-items:center;gap:0 14px;display:flex}.links a{padding:8px 0}.readings{text-align:center;font-variant-numeric:tabular-nums;grid-template-columns:1fr 1fr;padding:8px 0 14px;display:grid}.readings b{font-size:max(11px, calc(54px * var(--text)));line-height:1.1;display:block}.readings span{font-size:var(--sm);color:var(--text-secondary);align-items:center;gap:5px;display:inline-flex}.readings .icon{color:var(--green)}.meter{background:var(--bg-tertiary);border-radius:4px;height:8px;overflow:hidden}.meter span{background:var(--green);height:100%;display:block}.tap-pad{border:2px solid var(--accent);background:var(--bg-tertiary);touch-action:none;border-radius:18px;flex-direction:column;justify-content:center;align-items:center;width:100%;height:200px;display:flex}.tap-pad:active{background:var(--press)}.tap-pad b{font-size:max(11px, calc(60px * var(--text)));line-height:1.1}.tap-pad span{color:var(--text-secondary)}.confirm-row{grid-template-columns:1fr 1.4fr 1fr;gap:8px;display:grid}.confirm-row input{text-align:center;min-height:60px;font-size:30px;font-weight:700}.confirm-row button{padding:0}.key-row{flex-wrap:wrap;gap:8px;display:flex}.key-row input{text-align:center;flex:0 96px;min-height:52px;font-weight:700}.key-row .chip{min-height:52px;font-size:var(--md);border-radius:12px;flex-direction:column;flex:1 0 auto;gap:0;line-height:1.2}.sheet form>.wide{margin-top:6px}.sync-line{min-height:40px;font-size:var(--sm);color:var(--text-muted);text-align:left;align-items:center;gap:10px;display:flex}.sync-line span{flex:1}.sync-trouble{font-size:var(--sm);color:var(--yellow);text-align:left;padding-bottom:8px}.record-head{align-items:center;gap:14px;padding:4px 0 14px;display:flex}.record-head p{font-size:var(--sm)}.record-page .two{margin-bottom:8px}.record-page .row{min-height:60px}.tip{border-bottom:1px solid var(--bg-tertiary);font-size:var(--sm);color:var(--yellow);flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0 10px;display:flex}.tip span{flex:180px}.tip button{color:var(--text-primary)}.with-tip:has(.tip) .row{border-bottom:none}.with-tip:last-of-type{margin-bottom:14px}.plain-list{list-style:none}.plain-list li{border-bottom:1px solid var(--bg-tertiary);align-items:baseline;gap:6px;padding:9px 0;display:flex}.plain-list span{flex:1;min-width:0}.plain-list time{font-size:var(--sm);color:var(--text-muted)}.ways .btn-secondary{min-height:96px;font-size:var(--sm);flex-direction:column}.scan-video{aspect-ratio:4/3;object-fit:cover;background:#000;border-radius:12px;width:100%;margin-bottom:10px;display:block}.label-canvas{border-radius:8px;max-width:100%;max-height:40vh;margin:4px auto 0;display:block;box-shadow:0 2px 14px #0000004d}.looks{grid-template-columns:repeat(3,1fr);gap:10px;display:grid}.looks button{border:2px solid var(--border);font-size:var(--sm);color:var(--text-secondary);border-radius:12px;padding:6px 6px 8px;font-weight:600}.looks canvas{width:100%;box-shadow:0 0 0 1px var(--border);border-radius:5px;margin-bottom:6px;display:block}.looks .on{border-color:var(--accent);color:var(--text-primary)}.grip{width:38px;color:var(--text-muted);touch-action:none;cursor:grab;-webkit-touch-callout:none;flex:none;align-self:stretch;place-items:center;margin:0 -4px 0 -9px;display:grid}.grip+.row-main{padding-left:0}.lifted>.row{background:var(--bg-tertiary)}.is-dragging{-webkit-user-select:none;user-select:none}.is-dragging .lifted{box-shadow:0 6px 20px #00000059}.movers{flex:none;display:flex}.movers .icon-btn{width:40px;color:var(--text-primary)}.keep{min-width:calc(58px * var(--text));padding:2px 4px}.pair{border:1px solid var(--line);background:var(--bg-tertiary);border-radius:18px;flex-direction:column;flex:none;margin:7px 0;display:flex}.pair .chip{border:none;border-radius:17px 17px 0 0;min-height:36px;position:relative}.pair .chip:not(.on){background:0 0}.pair .chip:before{content:"";position:absolute;inset:-7px -6px 0}.pair .swap{border-top:1px solid var(--bg-primary);border-radius:0 0 17px 17px}.pair .swap:before{inset:0 -6px -7px}.keep-end{text-align:center;min-width:calc(58px * var(--text));font-size:var(--sm);color:var(--text-muted);flex:none}.pick>.row{border:none}.pick>.row .icon-btn{margin-right:-12px}.pick>.row+.btn-secondary{margin-top:6px}.pick>.chips:not(.wrap){margin:0 calc(-1 * var(--edge));padding-top:0;padding-bottom:0}.pick+.line{border-top:1px solid var(--bg-tertiary);margin-top:20px}.pick+.line .row-text>*{white-space:normal}.intro{padding-top:12px}.intro>div{justify-content:space-between;align-items:center;gap:12px;display:flex}.intro .link{margin:-6px 0}.intro h2{font-size:max(11px, calc(24px * var(--text)))}.intro p{color:var(--text-secondary);margin-top:4px}.set-head{padding-bottom:6px}.set-head .sub-head{padding-bottom:0}.set-head .link{margin-top:-7px;margin-bottom:-7px}.set-head>[role=status]{padding:0 var(--edge);font-size:var(--sm);color:var(--text-muted)}.set-head p+p{font-weight:600}.set-head p.good{color:var(--green)}.foot>.two{display:flex}.foot>.two>*{flex:auto}.length{align-items:center;gap:10px;margin-top:10px;display:flex}.length b{text-align:center;min-width:88px;font-size:var(--md)}.length>span{text-align:right;font-size:var(--sm);color:var(--text-muted);flex:1}.crate-edit{background:var(--bg-secondary);border-radius:12px;margin:4px 0 8px;padding:12px}.crate-edit input{background:var(--bg-primary)}.crate-edit .hint{padding:0}.foot .hint{text-align:center;padding:0 0 8px}.page{z-index:250;background:var(--bg-primary);outline:none;flex-direction:column;align-items:center;display:flex;position:fixed;inset:0}.page>*{width:100%;max-width:600px}.page>.notice{width:calc(100% - 2 * var(--edge));max-width:calc(600px - 2 * var(--edge));margin:0 0 8px}.settings{padding-bottom:calc(20px + env(safe-area-inset-bottom))}.settings section{border-bottom:1px solid var(--bg-tertiary);padding:16px 0}.settings section>h3:first-of-type{margin-top:10px}.settings .line{border:none}.settings .dragging{background:var(--bg-tertiary)}.swatches{grid-template-columns:repeat(auto-fill, minmax(calc(98px * var(--text)), 1fr));gap:10px;display:grid}.swatch{border:2px solid var(--border);background:var(--bg-primary);font-size:var(--sm);color:var(--text-primary);text-align:left;border-radius:14px;flex-direction:column;gap:8px;padding:7px 7px 8px;font-weight:600;line-height:1.2;display:flex}.swatch>span{padding:0 3px}.swatch .mock{background:var(--bg-tertiary);border-radius:8px;grid-template-columns:20px 1fr 14px;align-items:center;gap:4px 7px;width:100%;padding:9px 8px;display:grid}.mock i{background:var(--text-primary);border-radius:3px;height:5px}.mock i:nth-child(2){background:var(--text-muted);grid-area:2/2;width:65%;height:4px}.mock i:first-child{grid-area:1/2}.mock i:nth-child(3){border:6px solid var(--ring);background:var(--bg-primary);border-radius:50%;grid-area:1/1/3/1;width:20px;height:20px}.mock i:nth-child(4){background:var(--accent);border-radius:50%;grid-area:1/3/3/3;width:14px;height:14px}.swatch.on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}.switch{cursor:pointer;align-items:center;gap:14px;margin-top:18px;display:flex}.switch>span{flex:1}.switch b{font-weight:600;display:block}.switch b+span{font-size:var(--sm);color:var(--text-muted)}.switch input{appearance:none;background:var(--bg-tertiary);cursor:pointer;border-radius:16px;flex:none;width:52px;height:32px;min-height:0;padding:0;position:relative}.switch input:before{content:"";background:var(--text-secondary);border-radius:50%;width:24px;height:24px;position:absolute;top:3px;left:3px}.switch input:checked{border-color:var(--accent);background:var(--accent)}.switch input:checked:before{background:var(--on-accent);left:23px}details p{font-size:var(--sm);color:var(--text-secondary);padding:6px 0}summary{font-size:var(--sm);cursor:pointer;padding:10px 0;font-weight:600}summary h2{margin-right:10px;display:inline}summary span{color:var(--text-muted);font-weight:500}code{background:var(--bg-tertiary);color:var(--text-primary);border-radius:6px;padding:3px 6px;font-size:.95em}.toast-area{right:0;bottom:calc(86px + env(safe-area-inset-bottom));z-index:400;padding:0 var(--edge);pointer-events:none;justify-content:center;display:flex;position:fixed;left:0}.toast{background:var(--text-primary);min-height:46px;font-size:var(--sm);color:var(--bg-primary);pointer-events:auto;border-radius:23px;align-items:center;padding:0 18px;font-weight:600;display:flex;box-shadow:0 4px 18px #00000059}.toast button{min-height:46px;color:var(--toast-link);margin-right:-8px;padding:0 8px 0 16px;font-weight:700}:where(html:has(.view .foot)) .toast-area{bottom:calc(152px + env(safe-area-inset-bottom))}:where(html:has(.view .pair)) .toast-area{--beside:calc(10px + 58px * var(--text));padding-right:calc(var(--edge) + var(--beside))}:where(html:has(.view .pair)) .toast-area:before{content:"";flex:0 1000 var(--beside)}:where(html:has(.view .pair)) .toast{flex:none;max-width:100%}.toast-area.high{top:var(--toast-top);bottom:auto}html.covered .toast-area{top:calc(12px + var(--top));bottom:auto}.bottom{padding-bottom:max(3px, calc(env(safe-area-inset-bottom) - 18px));border-top:1px solid var(--border);background:var(--bg-primary);flex:none}.bottom-nav{display:flex}.bottom-nav button{font-size:var(--xs);color:var(--text-muted);flex-direction:column;flex:1;align-items:center;gap:1px;padding:6px 0 2px;font-weight:600;display:flex}.nav-icon{border-radius:15px;place-items:center;width:56px;height:30px;display:grid;position:relative}.nav-icon i{background:var(--accent);min-width:19px;color:var(--on-accent);text-align:center;border-radius:10px;padding:0 5px;font-size:11px;font-weight:700;line-height:19px;position:absolute;top:-3px;right:2px}.bottom-nav .active{color:var(--text-primary)}.active .nav-icon{background:var(--bg-tertiary)}.credit{text-align:center;color:var(--text-muted);font-size:11px}.credit a{color:inherit}@media (width<=400px){[data-text=large] .row:has(>.grip,>.num) .cover{display:none}}@media (width<=370px){.foot>.two .icon{display:none}}@media (width<=340px){.row:has(>.grip,>.num) .cover{display:none}[data-text=large] .seg button{padding:2px 4px;font-size:14px}}@media (width>=600px){.pick>.chips{flex-wrap:wrap}}@media (orientation:landscape) and (height<=500px){.app{max-width:none;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left);flex-direction:row-reverse}.bottom{border-top:none;border-right:1px solid var(--border);flex-direction:column;justify-content:space-between;width:76px;padding:4px 0;display:flex}.bottom-nav{flex-direction:column}.credit{padding:0 2px}.play{grid-template:auto minmax(0,1fr)/minmax(270px,42%) minmax(0,1fr);display:grid}.play .deck{grid-row:1/-1;overflow-y:auto}.toast-area{bottom:12px}:where(html:has(.view .foot)) .toast-area{bottom:78px}}@media (prefers-reduced-motion:no-preference){.sheet{animation:.2s ease-out rise}.sheet-back{animation:.2s fade}.page,.toast{animation:.15s fade}.row:has(>.arrived) .row-main{animation:.3s ease-out arrive}@keyframes arrive{0%{opacity:0;transform:translate(16px)}}@keyframes rise{0%{transform:translateY(60px)}}@keyframes fade{0%{opacity:0}}}</style>
+    <style>*{box-sizing:border-box;margin:0;padding:0}:root,[data-theme=ember]{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;--bg-primary:#0c0c0f;--bg-secondary:#15151b;--bg-tertiary:#1e1e26;--border:#30303c;--text-primary:#f2f2f5;--text-secondary:#b4b4c0;--text-muted:#9292a0;--accent:#ff7a40;--on-accent:#1c0a02;--green:#5fc979;--yellow:#ffc845;--red:#ff7468;--blue:#8fb0ff;--font:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif}html,body,#root{height:100%}html,body{overscroll-behavior:none}#root{height:100dvh}body{background:var(--bg-primary);color:var(--text-primary);font:calc(15px * var(--text))/1.4 var(--font);-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;background:0 0;border:none}input,textarea,select{font:inherit}em,i{font-style:normal}:focus-visible{outline:2px solid var(--blue);outline-offset:2px}::-webkit-scrollbar{width:6px}::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}:root{--text:1;--art:1;--line:transparent}:root,[data-theme=ember]{--plan-bg:#1b2238;--art-bg:#2b2b36;--ring:#4a4a59;--press:#3a2114;--toast-link:#a33a08;--tint:#ff74681f}[data-text=small]{--text:.88;--art:.72}[data-text=large]{--text:1.18;--art:1.1}[data-theme=midnight]{--bg-primary:#070b16;--bg-secondary:#0e1526;--bg-tertiary:#18223a;--border:#2b3957;--text-primary:#eef3ff;--text-secondary:#afbcd8;--text-muted:#8f9dbd;--accent:#4fc3f7;--on-accent:#03202e;--blue:#a5b8ff;--plan-bg:#2a2150;--art-bg:#243152;--ring:#45557f;--press:#123a52;--toast-link:#0b5c85}[data-theme=daylight]{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light;--bg-primary:#fff;--bg-secondary:#f4f4f1;--bg-tertiary:#eaeae5;--border:#c6c6be;--text-primary:#17171a;--text-secondary:#46464d;--text-muted:#5c5c64;--accent:#a83c06;--on-accent:#fff;--green:#17652b;--yellow:#7a4d00;--red:#b02318;--blue:#1f56c4;--plan-bg:#dfe6fa;--art-bg:#d6d6cf;--ring:#a5a59c;--press:#f6d9c8;--toast-link:#ffb08a;--tint:#b0231814}[data-theme=violet]{--bg-primary:#0d0917;--bg-secondary:#161026;--bg-tertiary:#221a39;--border:#3f3363;--text-primary:#f5f1ff;--text-secondary:#c5bae0;--text-muted:#a79aca;--accent:#b896ff;--on-accent:#1b0a3d;--blue:#8fd0ff;--plan-bg:#12304a;--art-bg:#30264e;--ring:#5d4d8e;--press:#38246a;--toast-link:#5b2bc4}[data-theme=rose]{--bg-primary:#130a0f;--bg-secondary:#1e1018;--bg-tertiary:#2c1924;--border:#523144;--text-primary:#fff1f6;--text-secondary:#dfbecc;--text-muted:#c09dad;--accent:#ff8ab7;--on-accent:#3a0820;--red:#ff8a6b;--blue:#a9c1ff;--plan-bg:#23204a;--art-bg:#3d2633;--ring:#6e4459;--press:#571d38;--toast-link:#a81455;--tint:#ff8a6b1f}[data-theme=forest]{--bg-primary:#07100c;--bg-secondary:#0e1a14;--bg-tertiary:#172820;--border:#2d4d3e;--text-primary:#eefaf3;--text-secondary:#b4d0c1;--text-muted:#91b0a0;--accent:#45de9b;--on-accent:#03210f;--green:#b4e36b;--yellow:#ffd25e;--red:#ff8f7d;--blue:#9cc8ff;--plan-bg:#14294a;--art-bg:#213a2e;--ring:#3f6a55;--press:#0f4a32;--toast-link:#0a6b40;--tint:#ff8f7d1f}[data-theme=acid]{--bg-primary:#0a0b08;--bg-secondary:#131510;--bg-tertiary:#1e2118;--border:#3a402d;--text-primary:#f6f8ee;--text-secondary:#c1c6b2;--text-muted:#9fa58f;--accent:#cbff3d;--on-accent:#1a2400;--green:#5fe0a0;--yellow:#ffb84d;--red:#ff8272;--blue:#8fbaff;--plan-bg:#2b1f45;--art-bg:#2b2f22;--ring:#525a3f;--press:#3a4a0c;--toast-link:#4a6300;--tint:#ff82721f}[data-theme=mono]{--bg-primary:#0b0b0b;--bg-secondary:#151515;--bg-tertiary:#212121;--border:#3a3a3a;--text-primary:#f4f4f4;--text-secondary:#bdbdbd;--text-muted:#9c9c9c;--accent:#fff;--on-accent:#0b0b0b;--green:#93d8a4;--yellow:#e8c66a;--red:#f2958b;--blue:#fff;--plan-bg:#2e2e2e;--art-bg:#2c2c2c;--ring:#545454;--press:#3a3a3a;--toast-link:#4d4d4d;--tint:#f2958b1f}[data-theme=cream]{color-scheme:light;--bg-primary:#fcf7ea;--bg-secondary:#f4ecd8;--bg-tertiary:#e9dfc6;--border:#c8bb9a;--text-primary:#211b10;--text-secondary:#4a412f;--text-muted:#5d533e;--accent:#0b5a55;--on-accent:#fff;--green:#2f6410;--yellow:#734600;--red:#a02314;--blue:#1f56c4;--plan-bg:#e3dff2;--art-bg:#ddd0b2;--ring:#b3a27c;--press:#cfe3dc;--toast-link:#7fe0d2;--tint:#a0231414}[data-theme=sky]{color-scheme:light;--bg-primary:#f8fbff;--bg-secondary:#eaf1fa;--bg-tertiary:#dbe6f4;--border:#aebfd4;--text-primary:#0e1a2b;--text-secondary:#37475c;--text-muted:#495a71;--accent:#0a4fae;--on-accent:#fff;--green:#17652b;--yellow:#6f4600;--red:#ab2116;--blue:#6a2bb5;--plan-bg:#e4dff7;--art-bg:#c9d8ea;--ring:#93abc6;--press:#c3dbfb;--toast-link:#8cc4ff;--tint:#ab211614}[data-theme=booth]{--bg-primary:#080000;--bg-secondary:#140302;--bg-tertiary:#210705;--border:#4d1712;--text-primary:#ff9d90;--text-secondary:#e27a6c;--text-muted:#cf685a;--accent:#ff5a45;--on-accent:#180000;--green:#ffb59f;--yellow:#ff9a55;--red:#ff6d5c;--blue:#ff9d90;--plan-bg:#330b07;--art-bg:#33100c;--ring:#6b241c;--press:#4a120b;--toast-link:#6b1206}[data-theme=booth] .cover img{filter:grayscale()sepia()hue-rotate(-50deg)saturate(4)brightness(.6)}[data-theme=contrast]{--bg-primary:#000;--bg-secondary:#000;--bg-tertiary:#1a1a1a;--border:#a0a0a0;--text-primary:#fff;--text-secondary:#fff;--text-muted:#e2e2e2;--accent:#ffe100;--on-accent:#000;--green:#6dff8d;--yellow:#ffc845;--red:#ff9a90;--blue:#7fd4ff;--line:var(--border);--plan-bg:#00224d;--art-bg:#333;--ring:#8a8a8a;--press:#4d4400;--toast-link:#7a3000}[data-text=small] .row{min-height:50px}[data-text=small] .row-main{gap:9px;padding:4px 0}[data-text=small] .row .row-text{grid-template-columns:minmax(0,max-content) minmax(0,1fr);align-items:center;column-gap:9px;display:grid}[data-text=small] .row .row-title{text-overflow:ellipsis;white-space:nowrap;grid-column:1/-1;display:block}[data-text=small] .row-title small{display:inline}[data-text=small] .row-title[data-side]:before{content:attr(data-side)}[data-text=small] .row-title+.row-artist .side{display:none}[data-text=small] .row-tags em+em:before{margin:0 3px}[data-text=small] .row-main:not(:last-child) .row-nums{margin-right:2px}[data-text=small] .row .row-artist{max-width:30vw}[data-text=small] .row :is(.row-note,.row-memo){grid-column:1/-1}[data-text=small] .row-nums b{font-size:18px}[data-text=small] .row-nums>span{flex-direction:row-reverse;gap:7px}[data-text=small] .round{width:40px;height:40px}[data-text=small] .line{min-height:50px;padding:5px 0}[data-text=small] .chip{min-height:36px}[data-text=small] .chips:not(.wrap){padding-top:4px;padding-bottom:4px}[data-text=small] .filter-tabs button{min-height:38px}[data-text=small] .topbar{min-height:46px;padding-bottom:2px}[data-text=small] .deck{padding-bottom:7px}[data-text=small] .deck .topbar{min-height:38px}[data-text=small] .deck-line,[data-text=small] .deck .next-up{margin-top:5px}[data-text=small] .bottom-nav button{padding-top:4px}[data-text=small] .nav-icon{height:26px}html{--head:var(--bg-primary)}.edge{display:none}@media not ((orientation:landscape) and (height<=500px)){html[data-home]{--top:calc(14px + env(safe-area-inset-top))}[data-home] .edge{z-index:500;background-color:var(--head);height:calc(12px + env(safe-area-inset-top));display:block;position:fixed;top:0;left:0;right:0}[data-home]:has(.sheet-back) .edge{background-color:color-mix(in srgb, #000 60%, var(--head))}}@media (width<=600px){html:has(.deck){--head:var(--bg-secondary)}html:has(.deck.planning){--head:var(--plan-bg)}html:has(.page){--head:var(--bg-primary)}}:root{--xs:max(11px, calc(12px * var(--text)));--sm:max(11px, calc(13.5px * var(--text)));--md:max(11px, calc(16px * var(--text)));--lg:max(11px, calc(19px * var(--text)));--field:max(16px, calc(16px * var(--text)));--edge:16px;--top:env(safe-area-inset-top)}.app{flex-direction:column;max-width:600px;height:100%;margin:0 auto;display:flex}.view{flex-direction:column;flex:1;min-width:0;min-height:0;display:flex}.scroll{min-height:0;padding:0 var(--edge) 16px;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;flex:1;overflow-y:auto}.foot{padding:10px var(--edge);border-top:1px solid var(--bg-tertiary)}.view:has(>.view)>.topbar{display:none}h1{font-size:var(--lg);font-weight:700}h2{font-size:var(--lg);font-weight:700;line-height:1.25}h3{font-size:var(--sm);color:var(--text-secondary);margin:18px 0 8px;font-weight:600}a{color:var(--accent)}.hint{font-size:var(--sm);color:var(--text-muted);padding:8px 0}.hint .icon{vertical-align:-2px}.muted{color:var(--text-muted)}.good{color:var(--green)}.warn,.hint.warn{color:var(--yellow)}.bad{color:var(--red)}.key{color:var(--accent);font-weight:700}.sr-only{clip-path:inset(50%);white-space:nowrap;width:1px;height:1px;position:absolute;overflow:hidden}.icon{fill:none;stroke:currentColor;stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;flex:none}.topbar{min-height:54px;padding:calc(6px + var(--top)) var(--edge) 4px;align-items:center;gap:8px;display:flex}.topbar h1:not(.sr-only){text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0;overflow:hidden}.topbar h1 small{font-size:var(--sm);color:var(--text-muted);font-weight:500}.topbar .search,.topbar .seg{flex:1;min-width:0;margin:0}.topbar>.icon-btn:last-child{margin-right:-11px}.icon-btn{width:44px;height:44px;color:var(--text-secondary);flex:none;place-items:center;display:grid}.icon-btn.back{color:var(--text-primary);margin-left:-13px}.sub-head{padding:8px var(--edge) 6px;align-items:center;gap:4px;display:flex}.sub-head>div{flex:1;min-width:0}.sub-head h2{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.sub-head p{font-size:var(--sm);color:var(--text-muted)}.btn-primary,.btn-secondary,.btn-danger{border:1px solid var(--line);min-height:46px;font-size:var(--md);border-radius:12px;justify-content:center;align-items:center;gap:7px;padding:4px 18px;font-weight:600;display:inline-flex}.btn-primary{background:var(--accent);color:var(--on-accent);border-color:#0000}.btn-secondary{background:var(--bg-tertiary)}.btn-secondary.on{background:var(--accent);color:var(--on-accent)}.btn-danger{background:var(--tint);color:var(--red)}.btn-sm{min-height:40px;font-size:var(--sm);padding:2px 14px}.wide{width:100%}.wide+.wide,.two+.wide,h2+.wide{margin-top:10px}.gap{margin-top:14px}.two{grid-template-columns:1fr 1fr;gap:10px;display:grid}.two+.two,.wide+.two{margin-top:10px}.two>*{min-width:0;padding-left:10px;padding-right:10px}.two>:only-child{grid-column:1/-1}.btn-row{flex-wrap:wrap;justify-content:center;gap:8px;display:flex}.link{min-height:40px;font-size:var(--sm);color:var(--accent);flex:none;align-items:center;gap:5px;font-weight:600;display:inline-flex}p .link{min-height:0;font-size:inherit;margin:-10px -6px;padding:10px 6px;text-decoration:underline;display:inline}.round{border:1px solid var(--line);background:var(--bg-tertiary);border-radius:50%;flex:none;place-items:center;width:44px;height:44px;display:grid}.round.on{background:var(--accent);color:var(--on-accent)}button:disabled,button[aria-disabled=true]{opacity:.45;cursor:default}.chips{padding:6px var(--edge);scrollbar-width:none;flex:none;gap:8px;display:flex;overflow-x:auto}.chips::-webkit-scrollbar{display:none}.chips.wrap{flex-wrap:wrap;padding:0;overflow:visible}.chip{border:1px solid var(--line);background:var(--bg-tertiary);min-height:40px;font-size:var(--sm);white-space:nowrap;border-radius:20px;flex:none;justify-content:center;align-items:center;gap:6px;padding:2px 14px;font-weight:600;display:inline-flex}.chip small{font-size:var(--xs);color:var(--text-secondary);font-weight:500}.chip.on{background:var(--text-primary);color:var(--bg-primary)}.chip.on small{color:inherit}.seg{border:1px solid var(--line);background:var(--bg-tertiary);border-radius:12px;padding:3px;display:flex}.seg button{min-height:38px;font-size:var(--sm);color:var(--text-secondary);white-space:nowrap;border-radius:9px;flex:auto;padding:2px 6px;font-weight:600}.seg .on{background:var(--text-primary);color:var(--bg-primary)}input,textarea,select{border:1px solid var(--border);background:var(--bg-secondary);min-width:0;color:var(--text-primary);font-size:var(--field);border-radius:12px}input{min-height:46px;padding:0 12px}textarea{resize:vertical;width:100%;padding:10px 12px;display:block}input::placeholder,textarea::placeholder{color:var(--text-muted);opacity:1}.search{margin:0 var(--edge);border:1px solid var(--border);background:var(--bg-secondary);color:var(--text-muted);border-radius:12px;align-items:center;padding-left:12px;display:flex}.search:focus-within{border-color:var(--blue)}.search input{background:0 0;border:none;outline:none;flex:1;min-height:42px;padding:0 8px}.search input::-webkit-search-cancel-button{display:none}.search .icon-btn{height:42px}.form{flex-direction:column;gap:12px;display:flex}.form label{font-size:var(--sm);color:var(--text-secondary);flex-direction:column;gap:5px;display:flex}.scroll>.line:first-child{margin-top:4px}.save-row{gap:8px;margin:12px 0;display:flex}.save-row input{flex:1}.row{border-bottom:1px solid var(--bg-tertiary);align-items:center;gap:8px;min-height:68px;display:flex}.row-main{text-align:left;flex:1;align-items:center;gap:12px;min-width:0;padding:6px 0;display:flex}.row-text{flex:1;min-width:0}.row-title{-webkit-line-clamp:2;font-size:var(--md);-webkit-box-orient:vertical;font-weight:600;line-height:1.25;display:-webkit-box;overflow:hidden}.row-title:has(small){-webkit-line-clamp:3}:is(.row-title,.deck-title) small{max-width:100%;color:var(--text-secondary);font-size:.9em;font-weight:500;display:inline-block}.row-artist{text-overflow:ellipsis;white-space:nowrap;font-size:var(--sm);color:var(--text-secondary);display:block;overflow:hidden}.row-tags{height:1.45em;font-size:var(--xs);color:var(--text-muted);flex-wrap:wrap;line-height:1.45;display:flex;overflow:hidden}.row-tags:empty{display:none}.row-tags em{text-overflow:ellipsis;white-space:nowrap;max-width:100%;overflow:hidden}.row-tags em+em:before{content:"·";color:var(--text-muted);margin:0 5px;font-weight:400}.row-tags .good,.row-tags .bad,.row-tags .warn{font-weight:600}.row-note{font-size:var(--xs);color:var(--yellow);font-weight:600;line-height:1.45}.row-memo{text-overflow:ellipsis;white-space:nowrap;font-size:var(--xs);color:var(--text-secondary);display:block;overflow:hidden}.row-nums{font-size:var(--sm);font-variant-numeric:tabular-nums;color:var(--text-secondary);flex-direction:column;flex:none;align-items:flex-end;display:flex}.row-nums b{font-size:max(11px, calc(22px * var(--text)));color:var(--text-primary);line-height:1.15}.row-nums b,.row-nums .key{position:relative}.row-nums sup{line-height:1;position:absolute;top:.15em;left:calc(100% + 1px)}.row-main:not(:last-child) .row-nums{margin-right:5px}.row-nums b.range{font-size:var(--md);line-height:1.4}.row-nums>span{flex-direction:column;align-items:flex-end;line-height:1.35;display:flex}.is-played .row-main{opacity:.65}.side,[data-text=small] .row-title[data-side]:before{background:var(--bg-tertiary);color:var(--text-primary);border-radius:5px;margin-right:7px;padding:0 5px;font-size:max(11px,.8em);font-weight:600;line-height:1.45;display:inline-block}.side.big{text-align:center;min-width:36px;font-size:var(--sm);color:var(--text-primary);border-radius:7px;flex:none;margin:0;padding:4px 6px}sup{color:var(--yellow);font-size:max(11px,.6em)}.cover{width:calc(var(--size) * var(--art));height:calc(var(--size) * var(--art));background:var(--art-bg);border-radius:7px;flex:none;place-items:center;display:grid;overflow:hidden}.cover img{object-fit:cover;width:100%;height:100%}.cover i{border:calc(var(--size) / 8) solid var(--ring);border-radius:50%;width:55%;height:55%}.num{text-align:center;width:20px;font-size:var(--sm);font-variant-numeric:tabular-nums;color:var(--text-muted);flex:none}.line{border-bottom:1px solid var(--bg-tertiary);text-align:left;align-items:center;gap:12px;width:100%;min-height:62px;padding:8px 0;display:flex}.line .row-text>*{text-overflow:ellipsis;white-space:nowrap;display:block;overflow:hidden}.line b{font-size:var(--md);font-weight:600}.line .row-text>span{font-size:var(--sm);color:var(--text-secondary)}.line>.icon{color:var(--text-muted)}.mini{border-bottom:1px solid var(--bg-tertiary);text-align:left;width:100%;min-height:44px;font-size:var(--sm);color:var(--text-secondary);align-items:center;gap:12px;display:flex}.mini span{text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0;overflow:hidden}.mini b{font-size:var(--md);color:var(--text-primary);font-weight:500}.mini>i{font-variant-numeric:tabular-nums;flex:none}.swab{border-radius:50%;flex:none;width:12px;height:12px;display:inline-block}.sub-head .swab{margin-right:8px}.list-bar,.list-note{min-height:40px;font-size:var(--sm);color:var(--text-muted);align-items:center;gap:2px;display:flex}.list-bar .link,.list-note .link,.sub-head .link{justify-content:center;min-width:44px;padding:0 8px}.list-bar .link:last-child,.list-note .link:last-child,.sub-head .link:last-child{margin-right:-8px}.list-bar{padding:0 var(--edge);border-bottom:1px solid var(--bg-tertiary);flex:none}.list-bar>span,.list-note>span{text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0;overflow:hidden}.list-note b{color:var(--text-primary)}.sort{align-items:center;gap:6px;display:flex}.sort select{field-sizing:content;appearance:none;background:0 0;border:none;min-height:40px;margin-right:-22px;padding-right:22px;font-weight:600}.sort .icon{pointer-events:none}.sort option{background:var(--bg-secondary)}.empty-state{text-align:center;color:var(--text-secondary);flex-direction:column;align-items:center;gap:12px;padding:32px 12px;display:flex}.empty-state p,.foot .hint{text-wrap:balance}.empty-state>.wide{max-width:320px;margin:0}.empty-state>.icon{color:var(--text-muted)}.empty-state h2{color:var(--text-primary)}.welcome{max-width:420px;margin:auto}#root>.welcome{flex-direction:column;justify-content:center;min-height:100dvh;display:flex}.notice{background:var(--bg-tertiary);font-size:var(--sm);border-radius:10px;align-items:center;gap:12px;margin:10px 0;padding:10px 12px;display:flex}.notice span{flex:1}.notice.bad{background:var(--tint)}.view>.notice{margin:8px var(--edge)}.foot .notice{margin-top:0}.foot .notice .link{min-height:0}.deck{background:var(--bg-secondary);flex:none;padding-bottom:14px}.deck.planning{background:var(--plan-bg)}.deck .topbar{min-height:50px;padding-top:calc(3px + var(--top));padding-bottom:3px}.deck .topbar h1:not(.sr-only){font-size:var(--md);color:var(--text-secondary);font-weight:600}.deck .row-artist{-webkit-line-clamp:2;white-space:normal;-webkit-box-orient:vertical;display:-webkit-box}[data-text=large] :is(.deck-title,.deck .row-artist){-webkit-line-clamp:3}.deck-actions{padding:8px var(--edge) 0;flex-wrap:wrap;align-items:center;gap:8px;display:flex}.deck-actions .chip{min-height:36px}.log{white-space:nowrap;margin-right:auto}@media (width<=400px),(orientation:landscape) and (height<=500px){.log>span{display:none}}.deck-main,.deck-line{padding:0 var(--edge);justify-content:space-between;align-items:center;gap:12px;display:flex}.deck-main .row-main{padding:0}.deck-title{-webkit-line-clamp:2;font-size:var(--lg);-webkit-box-orient:vertical;font-weight:700;line-height:1.2;display:-webkit-box;overflow:hidden}.deck-nums{font-variant-numeric:tabular-nums;flex-direction:column;flex:none;align-items:flex-end;display:flex}.deck-nums b{font-size:max(11px, calc(34px * var(--text)));line-height:1}.deck-nums>span{font-size:var(--sm);color:var(--text-secondary);align-items:center;gap:6px;margin-top:3px;display:flex}.deck-nums .key{font-size:var(--lg);line-height:1.2}.deck-nums:disabled{opacity:1}.deck-note{width:100%;min-height:30px;padding:4px var(--edge) 0;text-align:left;font-size:var(--sm);color:var(--text-secondary);align-items:center;gap:6px;display:flex}.deck-note span{text-overflow:ellipsis;white-space:nowrap;min-width:0;overflow:hidden}.deck-line{font-size:var(--sm);color:var(--text-secondary);margin-top:8px}.pitch{border:1px solid var(--line);background:var(--bg-tertiary);border-radius:12px;align-items:center;display:flex}.pitch b{text-align:center;min-width:68px;font-size:var(--md);font-variant-numeric:tabular-nums}.step{-webkit-touch-callout:none;place-items:center;width:52px;height:44px;display:grid}.pitch b,.step{color:var(--text-primary)}.next-up{margin:10px var(--edge) 0;border:1px solid var(--line);background:var(--bg-tertiary);border-radius:14px;align-items:center;gap:10px;padding:5px 5px 5px 12px;display:flex}.next-up .icon-btn{margin:0 -8px}.next-up.start.take-over{padding-left:12px}.start+.take-over{margin-top:0}.take-over p{flex:1;min-width:0;line-height:1.3}.take-over p span{font-size:var(--xs);color:var(--text-secondary);display:block}.take-over b{font-weight:600}.take-over .btn-secondary{border-radius:10px;min-height:44px;padding:0 14px 0 11px}.heard-mark{--size:60px;background:var(--bg-tertiary);color:var(--accent)}.heard-keys{padding:10px var(--edge) 0;flex-wrap:wrap;align-items:center;gap:8px;display:flex}.heard-keys p{font-size:var(--sm);color:var(--text-secondary);flex:999 150px;line-height:1.35}.key-chips{flex:1 0 auto;gap:8px;display:flex}.key-row:has(.key-chips) input{flex:1 0 96px}.key-chips .chip{min-height:48px;font-size:var(--md);border-radius:12px;flex-direction:column;flex:1;gap:0;min-width:62px;padding:2px 9px;line-height:1.2}.next-up .btn-primary{border-radius:10px;min-height:44px;padding:0 16px 0 12px}.next-track{text-align:left;flex:1;min-width:0;min-height:44px}.next-track b,.next-track span:not(.cover){text-overflow:ellipsis;white-space:nowrap;display:block;overflow:hidden}.next-track span:not(.cover){font-size:var(--xs);color:var(--text-secondary)}.next-track b{font-size:var(--md);color:var(--text-primary);font-weight:600}.next-up.start{margin-bottom:10px;padding-left:5px}.start .next-track{align-items:center;gap:10px;display:flex}.start .next-track>span:not(.cover){flex:1;min-width:0}.filter-row{border-bottom:1px solid var(--bg-tertiary);flex:none;align-items:center;display:flex}.filter-row .chips{flex:1;min-width:0;padding-right:24px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),#0000);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),#0000)}.filter-row>.icon-btn{width:52px;color:var(--text-primary)}.dot{position:relative}.dot:after{content:"";background:var(--accent);border-radius:50%;width:9px;height:9px;position:absolute;top:9px;right:11px}.set-log{margin-bottom:14px;list-style:none}.set-log li{border-bottom:1px solid var(--bg-tertiary);align-items:center;display:flex}.set-log .icon-btn{margin-right:-12px}.set-log button:not(.icon-btn){text-align:left;flex:1;align-items:center;gap:12px;min-width:0;min-height:52px;padding:5px 0;display:flex}.set-log time,.log-nums{font-size:var(--sm);font-variant-numeric:tabular-nums;color:var(--text-secondary);flex:none}.set-log b{text-overflow:ellipsis;white-space:nowrap;font-weight:600;display:block;overflow:hidden}.filter-tabs{padding:0 var(--edge);box-shadow:inset 0 -1px var(--bg-tertiary);flex:none;grid-template-columns:repeat(5,auto);display:grid}.filter-tabs button{min-height:44px;font-size:var(--sm);color:var(--text-secondary);white-space:nowrap;border-bottom:2px solid #0000;padding:0 4px;font-weight:600}.filter-tabs .open{border-color:var(--text-primary);color:var(--text-primary)}.filter-tabs .used{color:var(--text-primary)}.filter-tabs i{background:var(--text-primary);color:var(--bg-primary);font-size:var(--xs);border-radius:9px;margin-left:4px;padding:1px 6px}.sheet-back{z-index:300;background:#0009;justify-content:center;align-items:flex-end;display:flex;position:fixed;inset:0}.sheet{width:100%;max-width:600px;max-height:calc(100dvh - 28px - var(--top));border-top:1px solid var(--border);background:var(--bg-primary);border-radius:18px 18px 0 0;outline:none;flex-direction:column;display:flex}.sheet-top{padding:0 var(--edge);touch-action:none;flex:none}.grab{background:var(--border);border-radius:3px;width:38px;height:5px;margin:8px auto 2px;display:block}.sheet-head{align-items:center;gap:8px;min-height:48px;display:flex}.sheet-head>:first-child{flex:1;min-width:0}.sheet-head .icon-btn{align-self:flex-start;margin-right:-11px}.sheet-body{padding:8px var(--edge) calc(20px + env(safe-area-inset-bottom));overscroll-behavior:contain;overflow-y:auto}.sheet-body>h3:first-child{margin-top:0}.sheet-track{align-items:center;gap:12px;display:flex}.sheet-track h2{overflow-wrap:anywhere}.sheet-track .row-tags{height:auto;display:block}.playing-now{color:var(--accent);justify-content:center;align-items:center;gap:7px;font-weight:600;display:flex}.follow{font-size:var(--sm);color:var(--text-secondary);padding-top:10px}.follow.warn{color:var(--yellow)}.follow b{color:var(--text-primary)}.bpm-form{grid-template-columns:1fr 1fr auto;gap:8px;display:grid}.bpm-form input{font-weight:600}.under-form{min-height:40px;font-size:var(--sm);color:var(--text-secondary);justify-content:space-between;align-items:center;gap:10px;display:flex}.under-form .warn{color:var(--yellow)}.energy{grid-template-columns:repeat(5,1fr);gap:8px;display:grid}.energy .chip{min-height:44px;font-size:var(--md);padding:0}.ends{font-size:var(--xs);color:var(--text-muted);justify-content:space-between;padding-top:4px;display:flex}.h-row{justify-content:space-between;align-items:center;margin-top:12px;display:flex}.h-row h3{margin:0}.steps{margin:4px 0 16px 20px;line-height:1.7}.links{flex-wrap:wrap;align-items:center;gap:0 14px;display:flex}.links a{padding:8px 0}.readings{text-align:center;font-variant-numeric:tabular-nums;grid-template-columns:1fr 1fr;padding:8px 0 14px;display:grid}.readings b{font-size:max(11px, calc(54px * var(--text)));line-height:1.1;display:block}.readings span{font-size:var(--sm);color:var(--text-secondary);align-items:center;gap:5px;display:inline-flex}.readings .icon{color:var(--green)}.meter{background:var(--bg-tertiary);border-radius:4px;height:8px;overflow:hidden}.meter span{background:var(--green);height:100%;display:block}.tap-pad{border:2px solid var(--accent);background:var(--bg-tertiary);touch-action:none;border-radius:18px;flex-direction:column;justify-content:center;align-items:center;width:100%;height:200px;display:flex}.tap-pad:active{background:var(--press)}.tap-pad b{font-size:max(11px, calc(60px * var(--text)));line-height:1.1}.tap-pad span{color:var(--text-secondary)}.confirm-row{grid-template-columns:1fr 1.4fr 1fr;gap:8px;display:grid}.confirm-row input{text-align:center;min-height:60px;font-size:30px;font-weight:700}.confirm-row button{padding:0}.key-row{flex-wrap:wrap;gap:8px;display:flex}.key-row input{text-align:center;flex:0 96px;min-height:52px;font-weight:700}.key-row .chip{min-height:52px;font-size:var(--md);border-radius:12px;flex-direction:column;flex:1 0 auto;gap:0;line-height:1.2}.sheet form>.wide{margin-top:6px}.sync-line{min-height:40px;font-size:var(--sm);color:var(--text-muted);text-align:left;align-items:center;gap:10px;display:flex}.sync-line span{flex:1}.sync-trouble{font-size:var(--sm);color:var(--yellow);text-align:left;padding-bottom:8px}.record-head{align-items:center;gap:14px;padding:4px 0 14px;display:flex}.record-head p{font-size:var(--sm)}.record-page .two{margin-bottom:8px}.record-page .row{min-height:60px}.tip{border-bottom:1px solid var(--bg-tertiary);font-size:var(--sm);color:var(--yellow);flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0 10px;display:flex}.tip span{flex:180px}.tip button{color:var(--text-primary)}.with-tip:has(.tip) .row{border-bottom:none}.with-tip:last-of-type{margin-bottom:14px}.plain-list{list-style:none}.plain-list li{border-bottom:1px solid var(--bg-tertiary);align-items:baseline;gap:6px;padding:9px 0;display:flex}.plain-list span{flex:1;min-width:0}.plain-list time{font-size:var(--sm);color:var(--text-muted)}.ways .btn-secondary{min-height:96px;font-size:var(--sm);flex-direction:column}.scan-video{aspect-ratio:4/3;object-fit:cover;background:#000;border-radius:12px;width:100%;margin-bottom:10px;display:block}.label-canvas{border-radius:8px;max-width:100%;max-height:40vh;margin:4px auto 0;display:block;box-shadow:0 2px 14px #0000004d}.looks{grid-template-columns:repeat(3,1fr);gap:10px;display:grid}.looks button{border:2px solid var(--border);font-size:var(--sm);color:var(--text-secondary);border-radius:12px;padding:6px 6px 8px;font-weight:600}.looks canvas{width:100%;box-shadow:0 0 0 1px var(--border);border-radius:5px;margin-bottom:6px;display:block}.looks .on{border-color:var(--accent);color:var(--text-primary)}.grip{width:38px;color:var(--text-muted);touch-action:none;cursor:grab;-webkit-touch-callout:none;flex:none;align-self:stretch;place-items:center;margin:0 -4px 0 -9px;display:grid}.grip+.row-main{padding-left:0}.lifted>.row{background:var(--bg-tertiary)}.is-dragging{-webkit-user-select:none;user-select:none}.is-dragging .lifted{box-shadow:0 6px 20px #00000059}.movers{flex:none;display:flex}.movers .icon-btn{width:40px;color:var(--text-primary)}.keep{min-width:calc(58px * var(--text));padding:2px 4px}.pair{border:1px solid var(--line);background:var(--bg-tertiary);border-radius:18px;flex-direction:column;flex:none;align-self:flex-start;margin:7px 0;display:flex}.pair .chip{border:none;border-radius:17px 17px 0 0;min-height:36px;position:relative}.pair .chip:not(.on){background:0 0}.pair .chip:before{content:"";position:absolute;inset:-7px -6px 0}.pair .swap{border-top:1px solid var(--bg-primary);border-radius:0 0 17px 17px}.pair .swap:before{inset:0 -6px -7px}.keep-end{text-align:center;min-width:calc(58px * var(--text));font-size:var(--sm);color:var(--text-muted);flex:none}.pick>.row{border:none}.pick>.row .icon-btn{margin-right:-12px}.pick>.row+.btn-secondary{margin-top:6px}.pick>.chips:not(.wrap){margin:0 calc(-1 * var(--edge));padding-top:0;padding-bottom:0}.pick+.line{border-top:1px solid var(--bg-tertiary);margin-top:20px}.pick+.line .row-text>*{white-space:normal}.intro{padding-top:12px}.intro>div{justify-content:space-between;align-items:center;gap:12px;display:flex}.intro .link{margin:-6px 0}.intro h2{font-size:max(11px, calc(24px * var(--text)))}.intro p{color:var(--text-secondary);margin-top:4px}.set-head{padding-bottom:6px}.set-head .sub-head{padding-bottom:0}.set-head .link{margin-top:-7px;margin-bottom:-7px}.set-head>[role=status]{padding:0 var(--edge);font-size:var(--sm);color:var(--text-muted)}.set-head p+p{font-weight:600}.set-head p.good{color:var(--green)}.foot>.two{display:flex}.foot>.two>*{flex:auto}.length{align-items:center;gap:10px;margin-top:10px;display:flex}.length b{text-align:center;min-width:88px;font-size:var(--md)}.length>span{text-align:right;font-size:var(--sm);color:var(--text-muted);flex:1}.crate-edit{background:var(--bg-secondary);border-radius:12px;margin:4px 0 8px;padding:12px}.crate-edit input{background:var(--bg-primary)}.crate-edit .hint{padding:0}.foot .hint{text-align:center;padding:0 0 8px}.page{z-index:250;background:var(--bg-primary);outline:none;flex-direction:column;align-items:center;display:flex;position:fixed;inset:0}.page>*{width:100%;max-width:600px}.page>.notice{width:calc(100% - 2 * var(--edge));max-width:calc(600px - 2 * var(--edge));margin:0 0 8px}.settings{padding-bottom:calc(20px + env(safe-area-inset-bottom))}.settings section{border-bottom:1px solid var(--bg-tertiary);padding:16px 0}.settings section>h3:first-of-type{margin-top:10px}.settings .line{border:none}.settings .dragging{background:var(--bg-tertiary)}.swatches{grid-template-columns:repeat(auto-fill, minmax(calc(98px * var(--text)), 1fr));gap:10px;display:grid}.swatch{border:2px solid var(--border);background:var(--bg-primary);font-size:var(--sm);color:var(--text-primary);text-align:left;border-radius:14px;flex-direction:column;gap:8px;padding:7px 7px 8px;font-weight:600;line-height:1.2;display:flex}.swatch>span{padding:0 3px}.swatch .mock{background:var(--bg-tertiary);border-radius:8px;grid-template-columns:20px 1fr 14px;align-items:center;gap:4px 7px;width:100%;padding:9px 8px;display:grid}.mock i{background:var(--text-primary);border-radius:3px;height:5px}.mock i:nth-child(2){background:var(--text-muted);grid-area:2/2;width:65%;height:4px}.mock i:first-child{grid-area:1/2}.mock i:nth-child(3){border:6px solid var(--ring);background:var(--bg-primary);border-radius:50%;grid-area:1/1/3/1;width:20px;height:20px}.mock i:nth-child(4){background:var(--accent);border-radius:50%;grid-area:1/3/3/3;width:14px;height:14px}.swatch.on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}.switch{cursor:pointer;align-items:center;gap:14px;margin-top:18px;display:flex}.switch>span{flex:1}.switch b{font-weight:600;display:block}.switch b+span{font-size:var(--sm);color:var(--text-muted)}.switch input{appearance:none;background:var(--bg-tertiary);cursor:pointer;border-radius:16px;flex:none;width:52px;height:32px;min-height:0;padding:0;position:relative}.switch input:before{content:"";background:var(--text-secondary);border-radius:50%;width:24px;height:24px;position:absolute;top:3px;left:3px}.switch input:checked{border-color:var(--accent);background:var(--accent)}.switch input:checked:before{background:var(--on-accent);left:23px}details p{font-size:var(--sm);color:var(--text-secondary);padding:6px 0}summary{font-size:var(--sm);cursor:pointer;padding:10px 0;font-weight:600}summary h2{margin-right:10px;display:inline}summary span{color:var(--text-muted);font-weight:500}code{background:var(--bg-tertiary);color:var(--text-primary);border-radius:6px;padding:3px 6px;font-size:.95em}.toast-area{right:0;bottom:calc(86px + env(safe-area-inset-bottom));z-index:400;padding:0 var(--edge);pointer-events:none;justify-content:center;display:flex;position:fixed;left:0}.toast{background:var(--text-primary);min-height:46px;font-size:var(--sm);color:var(--bg-primary);pointer-events:auto;border-radius:23px;align-items:center;padding:0 18px;font-weight:600;display:flex;box-shadow:0 4px 18px #00000059}.toast button{min-height:46px;color:var(--toast-link);margin-right:-8px;padding:0 8px 0 16px;font-weight:700}:where(html:has(.view .foot)) .toast-area{bottom:calc(152px + env(safe-area-inset-bottom))}:where(html:has(.view .pair)) .toast-area{--beside:calc(10px + 58px * var(--text));padding-right:calc(var(--edge) + var(--beside))}:where(html:has(.view .pair)) .toast-area:before{content:"";flex:0 1000 var(--beside)}:where(html:has(.view .pair)) .toast{flex:none;max-width:100%}.toast-area.high{top:var(--toast-top);bottom:auto}html.covered .toast-area{top:calc(12px + var(--top));bottom:auto}.bottom{padding-bottom:max(3px, calc(env(safe-area-inset-bottom) - 18px));border-top:1px solid var(--border);background:var(--bg-primary);flex:none}.bottom-nav{display:flex}.bottom-nav button{font-size:var(--xs);color:var(--text-muted);flex-direction:column;flex:1;align-items:center;gap:1px;padding:6px 0 2px;font-weight:600;display:flex}.nav-icon{border-radius:15px;place-items:center;width:56px;height:30px;display:grid;position:relative}.nav-icon i{background:var(--accent);min-width:19px;color:var(--on-accent);text-align:center;border-radius:10px;padding:0 5px;font-size:11px;font-weight:700;line-height:19px;position:absolute;top:-3px;right:2px}.bottom-nav .active{color:var(--text-primary)}.active .nav-icon{background:var(--bg-tertiary)}.credit{text-align:center;color:var(--text-muted);font-size:11px}.credit a{color:inherit}@media (width<=400px){[data-text=large] .row:has(>.grip,>.num) .cover{display:none}}@media (width<=370px){.foot>.two .icon{display:none}}@media (width<=340px){.row:has(>.grip,>.num) .cover{display:none}[data-text=large] .seg button{padding:2px 4px;font-size:14px}}@media (width>=600px){.pick>.chips{flex-wrap:wrap}}@media (orientation:landscape) and (height<=500px){.app{max-width:none;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left);flex-direction:row-reverse}.bottom{border-top:none;border-right:1px solid var(--border);flex-direction:column;justify-content:space-between;width:76px;padding:4px 0;display:flex}.bottom-nav{flex-direction:column}.credit{padding:0 2px}.play{grid-template:auto minmax(0,1fr)/minmax(270px,42%) minmax(0,1fr);display:grid}.play .deck{grid-row:1/-1;overflow-y:auto}.toast-area{bottom:12px}:where(html:has(.view .foot)) .toast-area{bottom:78px}}@media (prefers-reduced-motion:no-preference){.sheet{animation:.2s ease-out rise}.sheet-back{animation:.2s fade}.page,.toast{animation:.15s fade}.row:has(>.arrived) .row-main{animation:.3s ease-out arrive}.arrived .keep{pointer-events:none}@keyframes arrive{0%{opacity:0;transform:translate(16px)}}@keyframes rise{0%{transform:translateY(60px)}}@keyframes fade{0%{opacity:0}}}</style>
     <script>
       {
         const page = document.documentElement.dataset;
@@ -66,10 +66,10 @@ const SET_LENGTH = { least: 3, usual: 10, most: 40 };
 const SET_TRIES = 12;
 const SHORTLIST = 60;
 const SET_MS = 700; // stop trying after this long, so a big crate stays quick on a phone
-const MEND_MS = 500; // and this long on a set that is too short, or can't do without a bad mix
-const MEND_TRIES = 1500; // give up after this many without finding a better one,
-const START_AFRESH = 15; // with a new beginning every so often,
-const CLIMB = 0.15; // which is this often one long climb through the crate
+const LONGEST_MS = 400; // when a set comes out short or with a bad mix, look this long for a better one,
+const TEMPO_STEP = 0.5; // at tempos this many percent apart,
+const CROWD = 53; // among this many tracks at most, which is what fits in one number,
+const WAYS = 40; // going on with this many ways to begin, or more the next time
 const CLASH = -60; // the planner says -30, but bringing a track back beats a key clash
 // How the tempo moves, as a share of the starting point's BPM at the first and last track.
 const SET_FEELS = {
@@ -210,7 +210,7 @@ function setRater({ shape, range, mixes, tired = {}, rise }) {
     return score + 6 * most;
   };
   rate.mix = (a, b, tempo) => mix(about(a), about(b), 12 * Math.log2(tempo));
-  return rate;
+  return Object.assign(rate, { about, together });
 }
 
 // A mix that can't be done: the track, or the tempo it has to move to, is further off than the pitch goes.
@@ -219,10 +219,154 @@ const outOfReach = (mix, i, plan, range) =>
 // One that can but won't sound right: the same disc twice running, or keys that clash.
 const isClash = (mix) => mix.sameDisc || (mix.move === `clash` && !mix.worked);
 
+// ---- The longest row of tracks that mix well ----
+// Any of up to 53 tracks as one whole number, a bit for each, which is quick to compare and to look up in a Map.
+const HALF = 2 ** 31; // bits only work up to here, so the rest are taken apart from these
+const high = (some) => (some / HALF) | 0;
+const low = (some) => (some - high(some) * HALF) | 0;
+const either = (a, b) => (high(a) | high(b)) * HALF + (low(a) | low(b));
+const both = (a, b) => (high(a) & high(b)) * HALF + (low(a) & low(b));
+const without = (a, b) => (high(a) & ~high(b)) * HALF + (low(a) & ~low(b));
+const those = (list, test) => list.reduce((some, item, k) => (test(item) ? some + 2 ** k : some), 0);
+function each(some, visit) {
+  for (let bits = low(some); bits; bits &= bits - 1) visit(31 - Math.clz32(bits & -bits));
+  for (let bits = high(some); bits; bits &= bits - 1) visit(62 - Math.clz32(bits & -bits));
+}
+function tally(some, amount = () => 1) {
+  let total = 0;
+  each(some, (k) => (total += amount(k)));
+  return total;
+}
+
+// For a list of tracks: which of them the row must have, and which can't go together or always can.
+function linked(list, { must, kept, rate }) {
+  const pairs = (test) => list.map((a) => those(list, (b) => a !== b && test(a, b)));
+  return {
+    list,
+    all: those(list, () => true),
+    needed: those(list, ({ track }) => must.has(track)),
+    pinned: those(list, ({ track }) => kept.some((k) => k.track === track)),
+    sameDisc: pairs((a, b) => rate.together(a, b).sameDisc),
+    worked: pairs((a, b) => rate.together(a, b).worked),
+    sameSong: pairs((a, b) => !must.has(a.track) && songOf(a.track) === songOf(b.track)),
+  };
+}
+
+// For each spot, by its tempo: which of the tracks could be there, and which go with which.
+function spotsFor({ list, all, pinned, sameDisc, worked }, goal, { kept, range }) {
+  let before;
+  return goal.map((tempo, spot) => {
+    const pin = kept.find((k) => k.spot === spot);
+    const near = those(list, ({ track }) => jt((tempo / track.bpm - 1) * 100, range) && (!pin || pin.track === track));
+    const here = pin ? near : without(near, pinned);
+    // The key each is heard in at this tempo, from 0 to 23, or 24 when it isn't known.
+    const tone = 12 * Math.log2(tempo);
+    const heard = list.map(({ num, letter, tone: own }) =>
+      num ? (2400 + 2 * num + 14 * Math.round(tone - own) + (letter === `B`)) % 24 : 24,
+    );
+    if (before && heard.every((key, k) => key === before.heard[k])) return (before = { ...before, tempo, here });
+    const inKey = Array(25).fill(0);
+    heard.forEach((key, k) => (inKey[key] += 2 ** k));
+    const goesWith = heard.map((key, k) => {
+      const fits = key === 24 ? [all] : [key, (key + 2) % 24, (key + 22) % 24, key ^ 1, 24].map((near) => inKey[near]);
+      return without([...fits, worked[k]].reduce(either), sameDisc[k] + 2 ** k);
+    });
+    return (before = { tempo, here, heard, goesWith });
+  });
+}
+
+// The best row that has all it must, with no more tracks than `goal` has tempos: the one with the fewest bad mixes, then
+// the longest, then the best match. It goes through every order they can play in, a spot at a time. All that matters of
+// an order is which tracks it has used, which it ends on and how many bad mixes that took, so that's what it keeps. When
+// there are more than `width` ways to go on, it takes the ones that used up the tracks with the fewest others to go with.
+// `best` is what it has to beat or equal, as { bad, long }. Gives nothing back once it's `late`.
+function bestRow(links, goal, { kept, rate, range, best, width, late }) {
+  const { list, needed, sameSong } = links;
+  const spots = spotsFor(links, goal, { kept, range });
+  // For each spot and each number of bad mixes: the tracks used so far, and which of them can be the last.
+  const ways = [[new Map()]];
+  each(spots[0].here, (k) => ways[0][0].set(2 ** k, 2 ** k));
+  const lengths = []; // how long it can be with all it must have, for each number of bad mixes
+  let cut = false; // whether there was more to go on with than `width`
+  for (let i = 1; i < goal.length; i++) {
+    if (late()) return null;
+    const { here, goesWith } = spots[i];
+    const next = Array.from({ length: best.bad + 1 }, () => new Map());
+    const add = (level, used, some) =>
+      each(some, (k) => {
+        const now = used + 2 ** k;
+        if (!both(sameSong[k], used)) level.set(now, either(level.get(now) || 0, 2 ** k));
+      });
+    ways[i - 1].forEach((level, bad) => {
+      for (const [used, last] of level) {
+        if (needed && tally(without(needed, used)) > goal.length - i) continue; // no room left for all it must have
+        let fits = 0;
+        each(last, (k) => (fits = either(fits, goesWith[k])));
+        const open = without(here, used);
+        add(next[bad], used, both(open, fits));
+        if (bad < best.bad) add(next[bad + 1], used, without(open, fits));
+      }
+    });
+    const company = goesWith.map((others, k) => (both(needed, 2 ** k) ? 0 : tally(others)));
+    ways[i] = next.map((level, bad) => {
+      // Getting to the same place with fewer bad mixes is always as good.
+      for (const [used, last] of bad ? level : []) {
+        const left = next.slice(0, bad).reduce((some, fewer) => without(some, fewer.get(used) || 0), last);
+        if (left) level.set(used, left);
+        else level.delete(used);
+      }
+      let some = [...level];
+      if (some.length > width) {
+        cut = true;
+        const ranked = some.map((way) => [tally(way[0], (k) => company[k]), way]).sort((a, b) => a[0] - b[0]);
+        some = ranked.slice(0, width).map(([, way]) => way);
+      }
+      if (some.some(([used]) => !without(needed, used))) lengths[bad] = i + 1;
+      return new Map(some);
+    });
+  }
+  const bad = lengths.findIndex(Boolean);
+  const long = lengths[bad];
+  if (!long || (bad === best.bad && long < best.long)) return { cut };
+
+  // The best match on the way to a track at a spot.
+  const known = new Map();
+  const wayTo = (i, bad, used, k) => {
+    const id = `${i} ${bad} ${used} ${k}`;
+    if (!known.has(id)) {
+      const { track, cost } = list[k];
+      const { tempo, goesWith } = spots[i];
+      const before = used - 2 ** k;
+      let way = { score: i ? -Infinity : 0 };
+      for (const clash of i ? [0, 1] : [])
+        each(ways[i - 1][bad - clash]?.get(before) || 0, (j) => {
+          if (!both(goesWith[j], 2 ** k) !== !!clash) return;
+          const from = wayTo(i - 1, bad - clash, before, j);
+          const score = from.score + rate.mix(list[j].track, track, tempo);
+          if (score > way.score) way = { score, from };
+        });
+      const need = Math.abs(tempo / track.bpm - 1) * 100;
+      known.set(id, { ...way, track, score: way.score - cost - (8 * need) / range });
+    }
+    return known.get(id);
+  };
+  let way = null;
+  for (const [used, last] of ways[long - 1][bad])
+    if (!without(needed, used))
+      each(last, (k) => {
+        const option = wayTo(long - 1, bad, used, k);
+        if (!way || option.score > way.score) way = option;
+      });
+  const tracks = [];
+  for (; way; way = way.from) tracks.unshift(way.track);
+  return { cut, tracks };
+}
+
 // size: how many tracks to aim for. include: ids of tracks that must be in it, wherever they fit best. tired: { id:
-// amount } for tracks already offered. remake: the set to make another of, as { ids, pace, keep }, where the tracks in
-// `keep` stay in their places. A track's key moves with its pitch, so those only stay in key with each other if the
-// new set runs at much the same tempo, which is what `pace` is for: what the old one started and ended with.
+// amount } for tracks already offered. seen: sets already offered, the latest last, each as its ids in one text; they
+// only come back when there's nothing else. remake: the set to make another of, as { ids, pace, keep }, where the
+// tracks in `keep` stay in their places. A track's key moves with its pitch, so those only stay in key with each other
+// if the new set runs at much the same tempo, which is what `pace` is for: what the old one started and ended with.
 function makeSet({
   pool,
   size = SET_LENGTH.usual,
@@ -232,6 +376,7 @@ function makeSet({
   include = [],
   remake,
   tired = {},
+  seen = [],
   random = Math.random,
 }) {
   const usable = pool.filter((track) => track.bpm).sort((a, b) => a.bpm - b.bpm);
@@ -245,11 +390,10 @@ function makeSet({
     .map((track) => ({ spot: remake.ids.indexOf(track.id), track }))
     .filter(({ spot }) => spot < full);
   const free = [...must].filter((track) => !kept.some((k) => k.track === track));
-  const shuffled = (list) => list.map((item) => [random(), item]).sort((a, b) => a[0] - b[0]).map(([, item]) => item);
   // Tells whether a song is still to come up, not counting those that are in the set anyway.
   const firstOfSong = () => {
-    const seen = new Set([...must].map(songOf));
-    return (track) => !seen.has(songOf(track)) && seen.add(songOf(track));
+    const had = new Set([...must].map(songOf));
+    return (track) => !had.has(songOf(track)) && had.add(songOf(track));
   };
 
   const { from, to, shape, energy } = SET_FEELS[feel] || SET_FEELS.steady;
@@ -262,21 +406,24 @@ function makeSet({
       const along = i / (n - 1);
       return start * (end / start) ** along * (shape === `peak` ? 1 + 0.025 * Lp(along) : 1);
     });
+  const curve = tempos(from, to, full);
   const proven = new Set(Object.keys(mixes).flatMap((pair) => pair.split(`|`)));
 
   const rate = setRater({ shape, range, mixes, tired, rise: wide ? wide[1] / wide[0] : to / from });
   const rated = (tracks, pace) => ({ tracks, pace, score: rate(tracks, pace) });
   const paced = (start, end) => [start, end].map((bpm, i) => ({ bpm, energy: energy[i] }));
   const atOwnSpeed = (tracks) => rated(tracks, paced(tracks[0].bpm, tracks.at(-1).bpm)); // the first and last, that is
-  // Fewest bad mixes, then most tracks, then best match. The score alone would give up a track for a milder clash.
+  // Fewest bad mixes, then most tracks, then not seen before or longest ago, then best match.
   const bads = ({ score }) => Math.round(score / BAD_MIX);
-  const better = (a, b) => (bads(b) - bads(a) || a.tracks.length - b.tracks.length || a.score - b.score) > 0;
+  const lastSeen = ({ tracks }) => seen.lastIndexOf(tracks.map(({ id }) => id).join());
+  const better = (a, b) =>
+    (bads(b) - bads(a) || a.tracks.length - b.tracks.length || lastSeen(b) - lastSeen(a) || a.score - b.score) > 0;
   let best = null;
   const compare = (set) => {
     if (!best || better(set, best)) best = set;
   };
   const ends = remake && remake.pace.map(({ bpm }) => bpm);
-  // The set to make another of, if that could be the answer: it has all it must, and no song twice that needn't be.
+  // The set to make another of, in case there's nothing else: if it has all it must, and no song twice that needn't be.
   const old = remake ? find(remake.ids) : [];
   const current =
     old.length > 1 &&
@@ -288,11 +435,11 @@ function makeSet({
 
   // Start from tracks with plenty of company at their tempo, and from ones not offered yet.
   const near = 1 + Math.min(range, 4) / 100;
-  let [low, high] = [0, 0];
+  let [behind, ahead] = [0, 0];
   const company = usable.map((track) => {
-    while (usable[low].bpm * near < track.bpm) low++;
-    while (high < usable.length && usable[high].bpm <= track.bpm * near) high++;
-    return Math.min(high - low, 40) / (1 + (tired[track.id] || 0));
+    while (usable[behind].bpm * near < track.bpm) behind++;
+    while (ahead < usable.length && usable[ahead].bpm <= track.bpm * near) ahead++;
+    return Math.min(ahead - behind, 40) / (1 + (tired[track.id] || 0));
   });
   const total = company.reduce((sum, n) => sum + n, 0);
   const pickAnchor = () => {
@@ -301,7 +448,7 @@ function makeSet({
   };
 
   // The tempo that suits the tracks already in place best, with the usual climb around it.
-  const level = (placed, curve) => {
+  const level = (placed) => {
     const base = placed.reduce((sum, { spot, track }) => sum + track.bpm / curve[spot], 0) / placed.length;
     return curve.map((share) => share * base);
   };
@@ -313,13 +460,13 @@ function makeSet({
   };
   // Spots for the chosen tracks, the best of many tries: near their own tempo and energy, and with enough tracks
   // between them to get from one key to the next.
-  const spread = (n, curve) => {
+  const spread = () => {
     const open = curve.map((_, spot) => spot).filter((spot) => !kept.some((k) => k.spot === spot));
     let found = null;
     for (let i = 0; i < 300; i++) {
       const spots = open.map((spot) => [random(), spot]).sort((a, b) => a[0] - b[0]);
       const placed = [...kept, ...free.map((track, k) => ({ spot: spots[k][1], track }))].sort((a, b) => a.spot - b.spot);
-      const goal = wide ? tempos(...wide, n) : level(placed, curve);
+      const goal = wide ? tempos(...wide, full) : level(placed);
       let cost = 6 * random();
       let before = null;
       for (const { spot, track } of placed) {
@@ -327,7 +474,7 @@ function makeSet({
         const key = Xe(Nt(track.key, need));
         cost += 10 * (need / range) ** 2 + (jt(need, range) ? 0 : 200);
         if (energy[1] && track.energy) {
-          const wanted = energy[0] + ((energy[1] - energy[0]) * spot) / (n - 1) + (shape === `peak` ? 1.5 * Lp(spot / (n - 1)) : 0);
+          const wanted = energy[0] + ((energy[1] - energy[0]) * spot) / (full - 1) + (shape === `peak` ? 1.5 * Lp(spot / (full - 1)) : 0);
           cost += 3 * Math.abs(track.energy - Math.min(5, wanted));
         }
         if (before) {
@@ -341,17 +488,16 @@ function makeSet({
     return found.placed;
   };
 
-  const attempt = (i, n) => {
-    const curve = tempos(from, to, n);
-    const last = n - 1;
-    const placed = free.length ? spread(n, curve) : kept;
+  const attempt = (i) => {
+    const last = full - 1;
+    const placed = free.length ? spread() : kept;
     const anchor = placed.length ? placed[i % placed.length].track : pickAnchor();
     const goal = wide
-      ? tempos(...wide, n)
+      ? tempos(...wide, full)
       : kept.length && i % 2 === 0
-        ? tempos(...ends, n)
+        ? tempos(...ends, full)
         : placed.length
-          ? level(placed, curve)
+          ? level(placed)
           : curve.map((share) => share * anchor.bpm);
     const [slowest, fastest] = [Math.min(...goal) / reach, Math.max(...goal) * reach];
     const isFirst = firstOfSong();
@@ -370,12 +516,9 @@ function makeSet({
       }))
       .sort((a, b) => b.rank - a.rank)
       .filter(({ track }) => isFirst(track))
-      .slice(0, Math.max(SHORTLIST, 3 * n));
+      .slice(0, Math.max(SHORTLIST, 3 * full));
     const chosen = [...list.map(({ track }) => track), ...must];
-    if (chosen.length < n) {
-      if (chosen.length > 1 && kept.every(({ spot }) => spot < chosen.length)) attempt(i, chosen.length);
-      return;
-    }
+    if (chosen.length < full) return;
 
     const lean = {};
     for (const { track, like } of list)
@@ -387,7 +530,7 @@ function makeSet({
     const settled = (spot, track, other) => {
       const [first, final] = spot ? [other, track] : [track, other];
       const row = goal.map((_, i) => pins.get(i) || (i === 0 ? first : i === last ? final : null));
-      const plan = Rp(first, final || { bpm: (first.bpm * goal[last]) / goal[0] }, n, shape);
+      const plan = Rp(first, final || { bpm: (first.bpm * goal[last]) / goal[0] }, full, shape);
       return row.reduce((sum, track, i) => {
         const before = i && row[i - 1];
         return track && before ? sum + rateMix(qp(before, track, plan[i].tempo, mixes)) : sum;
@@ -416,7 +559,7 @@ function makeSet({
     const plan = Gp({
       start,
       end,
-      length: n,
+      length: full,
       pool: chosen,
       range,
       shape,
@@ -426,147 +569,127 @@ function makeSet({
     });
     if (!plan.error) compare(atOwnSpeed(find(plan.ids)));
   };
-  let began = performance.now();
-  for (let i = 0; i < SET_TRIES && !(best && performance.now() - began > SET_MS); i++) attempt(i, full);
-
-  // Mending. Wherever a set has a bad mix, or has room for more, this makes the best change it can find. When nothing
-  // helps, it changes something that does no harm and looks again, or starts afresh at another tempo. The tempo is
-  // held meanwhile, as if the first and last track had been swapped, so a change in one place spoils nothing elsewhere.
-  const swapped = (tracks, i, j) => tracks.with(i, tracks[j]).with(j, tracks[i]);
-  const moved = (tracks, i, j) => tracks.toSpliced(i, 1).toSpliced(j, 0, tracks[i]);
-  const turned = (tracks, i, j) => [...tracks.slice(0, i), ...tracks.slice(i, j + 1).reverse(), ...tracks.slice(j + 1)];
-  const allowed = (tracks) => kept.every(({ spot, track }) => tracks[spot] === track);
-  const fine = (score) => score > BAD_MIX / 2;
-  const look = ({ tracks, pace }) => {
-    const plan = tracks.length > 1 ? Jp(tracks, shape, mixes, pace) : [{ tempo: pace[0].bpm, need: 0 }];
-    return { plan, bad: plan.flatMap((mix, i) => (isClash(mix) || outOfReach(mix, i, plan, range) ? [i] : [])) };
-  };
-  // Every track that could join these, in between two of them, the closest fits first.
-  const between = (tracks, before, after, tempo, next = tempo) => {
-    const inside = new Set(tracks.map(songOf));
-    const fits = [];
-    for (const track of usable) {
-      const need = (tempo / track.bpm - 1) * 100;
-      if (!jt(need, range) || inside.has(songOf(track))) continue;
-      const mix = (before ? rate.mix(before, track, tempo) : 0) + (after ? rate.mix(track, after, next) : 0);
-      fits.push({ track, score: mix - (10 * Math.abs(need)) / range - 26 * (tired[track.id] || 0) });
-    }
-    return fits.sort((a, b) => b.score - a.score);
-  };
-
-  const improve = (now) => {
-    const { tracks, pace } = now;
-    const n = tracks.length;
-    const { plan, bad } = look(now);
-    let next = now;
-    const offer = (tracks) => {
-      if (!allowed(tracks)) return;
-      const option = rated(tracks, pace);
-      if (option.score > next.score) next = option;
-    };
-    const spare = (tracks) => !tracks.some((track) => must.has(track));
-    // Beside a bad mix: another track, one fewer, or a new order. In a full set without any, another track beside a
-    // missing key, or in place of one offered before.
-    const weak = bad.length || n < full ? bad : plan.flatMap((mix, i) => (i && rateMix(mix) < Np.relative ? [i] : []));
-    const worn = bad.length || n < full ? [] : tracks.flatMap((track, i) => (tired[track.id] > 0.5 ? [i] : []));
-    for (const i of new Set([...weak.flatMap((i) => (i ? [i - 1, i] : [i])), ...worn])) {
-      if (!must.has(tracks[i])) {
-        const others = tracks.toSpliced(i, 1);
-        const fits = between(others, tracks[i - 1], tracks[i + 1], plan[i].tempo, plan[i + 1]?.tempo);
-        for (const { track } of fits.slice(0, 40)) offer(tracks.with(i, track));
-        if (bad.length && n > 2) offer(others);
-      }
-      if (bad.length)
-        for (let j = 0; j < n; j++) {
-          if (j === i) continue;
-          offer(swapped(tracks, i, j));
-          offer(moved(tracks, i, j));
-          offer(turned(tracks, Math.min(i, j), Math.max(i, j)));
-        }
-    }
-    for (const i of bad) {
-      if (i && spare(tracks.slice(i))) offer(tracks.slice(0, i));
-      if (i && spare(tracks.slice(0, i))) offer(tracks.slice(i));
-    }
-    // A track to go in between, in place of one elsewhere if the set is full.
-    for (let i = 0; i <= n; i++) {
-      if (bad.length ? !bad.includes(i) : n === full) continue;
-      for (const { track, score } of between(tracks, tracks[i - 1], tracks[i], plan[Math.min(i, n - 1)].tempo).slice(0, 10)) {
-        if (!bad.length && !fine(score)) break;
-        const longer = tracks.toSpliced(i, 0, track);
-        if (n < full) offer(longer);
-        else longer.forEach((old, k) => k !== i && !must.has(old) && offer(longer.toSpliced(k, 1)));
-      }
-    }
-    return next !== now && next;
-  };
-
-  // A stretch turned round or a track replaced, picked at random from those that leave every mix as good.
-  const wander = (now) => {
-    const { tracks, pace, score } = now;
-    const n = tracks.length;
-    const { plan } = look(now);
-    const good = (a, b, i) => !a || !b || fine(rate.mix(a, b, plan[i].tempo));
-    const options = [];
-    for (let i = 0; i < n; i++) {
-      for (let j = i + 1; j < n; j++)
-        if (good(tracks[i - 1], tracks[j], i) && good(tracks[i], tracks[j + 1], j + 1)) options.push(() => turned(tracks, i, j));
-      if (must.has(tracks[i])) continue;
-      for (const { track, score } of between(tracks, tracks[i - 1], tracks[i + 1], plan[i].tempo, plan[i + 1]?.tempo))
-        if (fine(score)) options.push(() => tracks.with(i, track));
-        else break;
-    }
-    for (let go = 0; go < 12 && options.length; go++) {
-      const option = rated(options[Math.floor(random() * options.length)](), pace);
-      if (allowed(option.tracks) && option.score > score + BAD_MIX / 2) return option;
-    }
-    return null;
-  };
-  // As many tracks as wanted, from slow to fast: the way through a crate that has only a few at any one tempo.
-  const climbing = () => {
-    const spots = [...must].map((track) => usable.indexOf(track));
-    const width = Math.min(usable.length, full + Math.floor(full * random()));
-    const middle = spots.length ? (Math.min(...spots) + Math.max(...spots)) / 2 : random() * usable.length;
-    const start = within(Math.round(middle - width / 2), 0, usable.length - width);
-    const others = usable.slice(Math.min(start, ...spots), Math.max(start + width, ...spots.map((spot) => spot + 1)));
-    const add = shuffled(others).filter(firstOfSong()).slice(0, full - must.size);
-    const tracks = [...must, ...add].sort((a, b) => a.bpm - b.bpm);
-    return atOwnSpeed(tracks);
-  };
-  const afresh = () => {
-    if (kept.length) return rated(current || best.tracks, paced(...ends));
-    if (random() < CLIMB) return climbing();
-    const tracks = shuffled([...must]);
-    if (wide) return rated(tracks, paced(...wide));
-    if (!tracks.length) tracks.push(pickAnchor());
-    const middle = tracks.length > 1 ? Math.sqrt(speeds[0] * speeds.at(-1)) : tracks[0].bpm;
-    const base = middle * (1 + ((random() - 0.5) * range) / 100);
-    // Now and then with more of a climb, or less, to reach tracks further apart in tempo.
-    const climb = random() < 0.5 ? 1 : 0.96 + 0.1 * random();
-    return rated(tracks, paced(base * from, base * to * climb));
-  };
-
+  const began = performance.now();
+  for (let i = 0; i < SET_TRIES && !(best && performance.now() - began > SET_MS); i++) attempt(i);
   if (current) compare(rated(current, paced(...ends)));
-  if (!best && kept.length) return { error: `apart` };
-  if (!best) best = afresh();
-  let now = best;
-  began = performance.now();
-  for (let idle = 1; ; ) {
-    if (better(now, best)) [best, idle] = [now, 1];
-    const late = performance.now() - began > MEND_MS;
-    const next = !(late && fine(best.score)) && improve(now);
-    if (next) now = next;
-    else if (late || idle > MEND_TRIES || (best.tracks.length === full && fine(best.score))) break;
-    else now = (idle++ % START_AFRESH && wander(now)) || afresh();
-  }
+  const fine = (score) => score > BAD_MIX / 2;
+  const done = () => !!best && best.tracks.length === full && fine(best.score) && lastSeen(best) < 0;
 
-  if (best.tracks.length < 2) return { error: `apart` };
+  // Out of too many tracks, the ones with the most others to go with.
+  const crowd = (list) => {
+    if (list.length <= CROWD) return list;
+    const keys = {};
+    for (const { num, letter } of list) keys[num + letter] = (keys[num + letter] || 0) + 1;
+    const others = ({ num, letter }) =>
+      num
+        ? [num + letter, (num % 12) + 1 + letter, ((num + 10) % 12) + 1 + letter, num + (letter === `A` ? `B` : `A`)]
+            .map((key) => keys[key] || 0)
+            .reduce((a, b) => a + b)
+        : list.length;
+    return list
+      .map((one) => ({ one, rank: must.has(one.track) ? Infinity : others(one) - one.cost / 8 + 3 * random() }))
+      .sort((a, b) => b.rank - a.rank)
+      .slice(0, CROWD)
+      .map(({ one }) => one);
+  };
+  // Looks at one tempo after another, the ones with the most songs in reach first, over and over: each time a bit off the
+  // last ones, with a different climb, and with more ways to go on.
+  const longest = () => {
+    const began = performance.now();
+    const late = () => performance.now() - began > LONGEST_MS;
+    const songs = new Set([...must].map(songOf));
+    const able = usable.filter((track) => must.has(track) || !songs.has(songOf(track))).map(rate.about);
+    const every = able.length <= CROWD && linked(able, { must, kept, rate });
+    const grid = (from, to) => {
+      const list = [];
+      for (let at = from * (1 + (TEMPO_STEP * random()) / 100); at < to; at *= 1 + TEMPO_STEP / 100) list.push(at);
+      return list;
+    };
+    const around = (pair) => grid(1 / reach, reach).map((share) => pair.map((tempo) => tempo * share));
+    for (let round = 0, cut = true; round < 12 || cut || !fine(best?.score); round++) {
+      cut = false;
+      // The usual climb at first, then a bit less or more, and every third time anything up to a much steeper one.
+      const more = round % 3 ? 0.16 : 0.04 + 0.12 * (round % 12);
+      const climb = () => (round ? 0.96 + more * random() : 1);
+      const paces = wide ? around(wide) : ends && kept.length ? around(ends) : [];
+      if (!wide)
+        for (const base of grid(usable[0].bpm / reach, usable.at(-1).bpm * reach))
+          paces.push([base * from, base * to * climb()]);
+      const tries = paces
+        .map(([start, end]) => {
+          const [slowest, fastest] = [Math.min(start, end), Math.max(start, end) * (shape === `peak` ? 1.025 : 1)];
+          const list = able.filter(({ track: { bpm } }) => bpm * reach >= slowest && bpm * (2 - reach) <= fastest);
+          return { start, end, list, most: new Set(list.map(({ track }) => songOf(track))).size + repeats([...must]) };
+        })
+        .filter(({ list, most }) => most > 1 && list.filter(({ track }) => must.has(track)).length === must.size)
+        .sort((a, b) => b.most - a.most);
+      if (!tries.length) return;
+      for (const { start, end, list, most } of tries) {
+        if (late()) return;
+        // Only chosen tracks are worth a bad mix, if there's no way around it.
+        const bad = must.size && (best ? bads(best) : must.size - 1);
+        const long = best && bads(best) === bad ? best.tracks.length : 0;
+        const least = Math.max(2, bad ? must.size : long);
+        const links = every || linked(crowd(list), { must, kept, rate });
+        let n = Math.min(full, most);
+        if (bad && round % 2) n -= Math.floor(random() * (n - least + 1)); // a shorter one may do without
+        while (n >= least) {
+          const goal = tempos(start, end, n);
+          if (goal.some((tempo, i) => i && !jt((tempo / goal[i - 1] - 1) * 100, range))) break; // too steep
+          const row = bestRow(links, goal, { kept, rate, range, best: { bad, long }, width: WAYS * 4 ** Math.min(round, 2), late });
+          if (!row) return;
+          cut ||= row.cut;
+          const got = row.tracks?.length;
+          // One that stops early has the first part of the climb. But a peak would be cut off, and tracks far apart in
+          // tempo may need all of it, so those are done again with fewer spots.
+          if (got === n || (got && shape !== `peak`)) {
+            compare(rated(row.tracks, paced(start, goal[got - 1])));
+            break;
+          }
+          n = got || (wide ? n - 1 : 0);
+        }
+        if (done()) return;
+      }
+    }
+  };
+  if (!done()) longest();
+
+  // Last, a better match here and there: another track beside a missing key, or in place of one offered before.
+  const polished = (now) => {
+    const { tracks, pace } = now;
+    const plan = Jp(tracks, shape, mixes, pace);
+    const weak = (i) => i > 0 && i < tracks.length && rateMix(plan[i]) < Np.relative;
+    let next = now;
+    tracks.forEach((old, i) => {
+      if (must.has(old) || !(weak(i) || weak(i + 1) || tired[old.id] > 0.5)) return;
+      const others = new Set(tracks.toSpliced(i, 1).map(songOf));
+      const [before, after] = [tracks[i - 1], tracks[i + 1]];
+      usable
+        .filter((track) => !others.has(songOf(track)) && jt((plan[i].tempo / track.bpm - 1) * 100, range))
+        .map((track) => {
+          const need = Math.abs(plan[i].tempo / track.bpm - 1) * 100;
+          const mix = (before ? rate.mix(before, track, plan[i].tempo) : 0) + (after ? rate.mix(track, after, plan[i + 1].tempo) : 0);
+          return { track, score: mix - (10 * need) / range - 26 * (tired[track.id] || 0) };
+        })
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 40)
+        .forEach(({ track }) => {
+          const option = rated(tracks.with(i, track), pace);
+          if (option.score > next.score) next = option;
+        });
+    });
+    return next;
+  };
+  if (!best) return { error: `apart` };
+  for (let now = best, next; (next = polished(now)) !== now; now = next) compare(next);
+
   // The first and last track play at their own speed if the set works about as well that way.
   const plain = atOwnSpeed(best.tracks);
   const { tracks, pace, score } = plain.score > best.score - 60 ? plain : best;
-  const { plan, bad } = look({ tracks, pace });
-  if (plan.some((mix, i) => outOfReach(mix, i, plan, range)) || (bad.length && !must.size)) return { error: `apart` };
-  return { ids: tracks.map(({ id }) => id), shape, pace: pace === plain.pace ? undefined : pace, score, bad: bad.length };
+  const plan = Jp(tracks, shape, mixes, pace);
+  const bad = plan.filter(isClash).length;
+  if (plan.some((mix, i) => outOfReach(mix, i, plan, range)) || (bad && !must.size)) return { error: `apart` };
+  return { ids: tracks.map(({ id }) => id), shape, pace: pace === plain.pace ? undefined : pace, score, bad };
 }
 
 // Another track for one place in a finished set. The rest stays as it is and keeps its tempo (`pace`, if that's no
@@ -685,6 +808,7 @@ function BuildSet({ tracks, crates, search, now, prefs, mixes, session, onLineUp
   const [swapping, setSwapping] = useState(null);
   const [query, setQuery] = useState(``);
   const [tired, setTired] = useState({});
+  const [seen, setSeen] = useState([]);
   const [held, setHeld] = ti(`build-held`, {});
   const [arrived, setArrived] = useState(null);
   const [saving, setSaving] = useState(false);
@@ -741,19 +865,21 @@ function BuildSet({ tracks, crates, search, now, prefs, mixes, session, onLineUp
     setQuery(``);
     setError(``);
   };
-  const replaceSet = (next, message, { held: held2 = {}, top } = {}) => {
+  const replaceSet = (next, message, { held: held2 = {}, place } = {}) => {
     showSet();
     change({ pace: void 0, ...next });
     setHeld(held2);
     setArrived(null);
     if (!set) return;
-    Kt(message, () => {
+    const undo = () => {
       showSet();
       setRoute(route);
       setTired(tired);
       fe(route);
       _e();
-    }, top);
+    };
+    if (place) setTimeout(() => Kt(message, undo, place()));
+    else Kt(message, undo);
   };
   const pinned = (ids, pins = route.pins) => Object.fromEntries(ids.map((id, i) => [i, id]).filter(([, id]) => pins.includes(id)));
   const planBetween = (ids, { pins, stay = [], ...options }) => Gp({
@@ -787,6 +913,7 @@ function BuildSet({ tracks, crates, search, now, prefs, mixes, session, onLineUp
     setError(``);
     setTimeout(() => {
       const next = worn(0.65);
+      const shown = set ? [...seen.filter((ids2) => ids2 !== route.ids.join()), route.ids.join()].slice(-60) : seen;
       const sameSize = size === (route.asked || route.ids?.length);
       const made = makeSet({
         pool: choice,
@@ -796,7 +923,8 @@ function BuildSet({ tracks, crates, search, now, prefs, mixes, session, onLineUp
         mixes,
         include: route.pins,
         remake: again && sameSize ? { ids: route.ids, pace, keep: route.pins } : void 0,
-        tired: next
+        tired: next,
+        seen: shown
       });
       setBusy(false);
       if (made.error) return setError(tooFarApart());
@@ -805,6 +933,7 @@ function BuildSet({ tracks, crates, search, now, prefs, mixes, session, onLineUp
           chosen.length ? `Nothing else fits around the tracks you’ve kept. Keep fewer, or add more records.` : `These are the only tracks that fit together. Tap Change to choose from more records.`
         );
       setTired(next);
+      setSeen([...shown, made.ids.join()]);
       setOwn(false);
       const { ids, shape, bad } = made;
       replaceSet({ ids, shape, pace: made.pace, made: `auto`, asked: size, forced: bad > 0 }, `New set made`);
@@ -861,14 +990,15 @@ function BuildSet({ tracks, crates, search, now, prefs, mixes, session, onLineUp
     if (!found) return Kt(`Nothing else fits here. Tap the track to choose one.`);
     setTired(offered([set[spot]]));
     const list = button.closest(`.scroll`);
-    const [row, area] = [button.closest(`.row`), list].map((part) => part.getBoundingClientRect());
-    const tallest = Math.max(...[...list.querySelectorAll(`.row`)].map((other) => other.offsetHeight));
-    const below = area.bottom - 60 - (row.top + tallest);
-    const above = row.top - (area.top + 60);
+    const place = () => {
+      const [row, area] = [list.querySelectorAll(`.row`)[spot], list].map((part) => part.getBoundingClientRect());
+      const [above, below] = [row.top - (area.top + 60), area.bottom - 60 - row.bottom];
+      return below < 0 && above > below && area.top + 8;
+    };
     replaceSet(
       { ids: route.ids.map((id, i) => i === spot ? found.id : id), pace: holdPace },
       found.again ? `Seen them all, starting over` : `Track swapped`,
-      { held: found.held, top: below < 0 && above > below && area.top + 8 }
+      { held: found.held, place }
     );
     setArrived(spot);
   };
